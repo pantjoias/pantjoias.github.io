@@ -42,7 +42,7 @@ collections:
     delete: true
     slug: "{{nome}}"
     identifier_field: nome
-    summary: "{{nome}} · {{categoria}} · {{preco | default('sem preço')}}"
+    summary: "{{nome}} · {{categoria}} · R$ {{preco | default('— sem preço')}}"
     # Foto na lista: funciona tanto nas peças antigas quanto nas editadas pelo painel
     thumbnail: [imagens.*.foto, imagens.*]
     sortable_fields: [nome, preco, data, categoria]
