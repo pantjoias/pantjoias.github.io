@@ -22,6 +22,7 @@ for (const arquivo of readdirSync(pasta).filter((f) => f.endsWith(".json")).sort
       selo: p.selo || "",
       destaque: !!p.destaque,
       ativo: p.ativo !== false,
+      provaDagua: p.provaDagua !== false,
       imagens,
       ordem: Date.parse(p.data || "") || 0,
     });
