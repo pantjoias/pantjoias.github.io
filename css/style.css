@@ -440,3 +440,13 @@ a.btn-add { display: flex; align-items: center; justify-content: center; }
   .porque-grade { grid-template-columns: minmax(0, 1fr); }
   .porque-item { border-radius: 24px; aspect-ratio: auto; padding: 28px 22px; }
 }
+
+/* Faixa de avisos em movimento no topo */
+.aviso { overflow: hidden; padding: 9px 0; text-align: left; white-space: nowrap; }
+.aviso-trilho { display: flex; width: max-content; animation: aviso-rolar 40s linear infinite; }
+.aviso-trilho span { display: inline-flex; align-items: center; gap: 12px; padding: 0 26px; }
+.aviso-trilho span::before { content: "◆"; font-size: 7px; color: var(--ouro); }
+.aviso-trilho .forte { text-transform: uppercase; font-weight: 600; letter-spacing: .07em; }
+.aviso:hover .aviso-trilho { animation-play-state: paused; }
+@keyframes aviso-rolar { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .aviso-trilho { animation-duration: 120s; } }
