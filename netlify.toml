@@ -9,3 +9,10 @@
   for = "/admin/*"
   [headers.values]
     X-Robots-Tag = "noindex"
+
+# O site mudou para o GitHub Pages: o link antigo do Netlify leva as clientes ao novo.
+[[redirects]]
+  from = "/*"
+  to = "https://pantjoias.github.io/:splat"
+  status = 301
+  force = true
