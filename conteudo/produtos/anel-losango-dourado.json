@@ -1,15 +1,20 @@
 {
-  "nome": "Anel Losango Dourado",
+  "nome": "Anel Olho Grego",
   "categoria": "aneis",
   "imagens": [
-    {
-      "foto": "/img/produtos/anel-losango-dourado-1.webp"
-    }
+    "/img/produtos/anel-losango-dourado-1.webp"
   ],
-  "descricao": "Anel dourado com detalhe em losango e acabamento trabalhado, cheio de personalidade. Ideal para usar sozinho ou em mix de anéis. Combina com o Brinco Trama Dourado e com o Bracelete Cravejado Baguete.",
-  "detalhes": [],
+  "preco": 19.99,
+  "precoAntigo": null,
+  "material": "",
+  "descricao": "Moderno e cheio de personalidade, o Anel Olho Grego Dourado é perfeito para quem ama acessórios que se destacam. Com detalhe de olho grego e acabamento trabalhado, traz elegância e sofisticação para as mãos. Ideal para usar sozinho ou combinar com outros anéis, criando composições únicas e estilosas.",
+  "detalhes": [
+    "Regulável"
+  ],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:26.000Z"
 }
