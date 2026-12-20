@@ -1,4 +1,5 @@
 # Publica a loja no GitHub Pages a cada alteração (painel /admin ou código).
+# Um único passo, sem instalações extras, para publicar o mais rápido possível.
 name: Publicar site
 on:
   push:
@@ -12,25 +13,17 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - name: Juntar as peças do painel
-        run: node scripts/gerar-produtos.mjs
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-  deploy:
-    needs: build
+  publicar:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.publicar.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+      - name: Juntar as peças do painel
+        run: node scripts/gerar-produtos.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
       - id: publicar
         uses: actions/deploy-pages@v4
