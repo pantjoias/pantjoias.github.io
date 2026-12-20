@@ -34,7 +34,7 @@ collections:
   - name: produtos
     label: Peças
     label_singular: Peça
-    description: Cadastre, edite e esconda as peças da loja. As mudanças aparecem no site em cerca de 1 minuto.
+    description: Cadastre, edite e esconda as peças da loja. As mudanças aparecem no site em cerca de 30 segundos.
     folder: conteudo/produtos
     format: json
     extension: json
@@ -42,8 +42,9 @@ collections:
     delete: true
     slug: "{{nome}}"
     identifier_field: nome
-    summary: "{{nome}} · {{categoria}} · R$ {{preco}}"
-    thumbnail: imagens.*.foto
+    summary: "{{nome}} · {{categoria}} · {{preco | default('sem preço')}}"
+    # Foto na lista: funciona tanto nas peças antigas quanto nas editadas pelo painel
+    thumbnail: [imagens.*.foto, imagens.*]
     sortable_fields: [nome, preco, data, categoria]
     view_filters:
       - { label: "Escondidas", field: ativo, pattern: false }
