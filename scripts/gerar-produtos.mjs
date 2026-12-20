@@ -1,5 +1,5 @@
 // Junta todas as peças de conteudo/produtos/*.json em js/produtos.js.
-// O Netlify roda este script automaticamente a cada mudança feita no painel.
+// O GitHub roda este script automaticamente a cada mudança feita no painel.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -14,6 +14,7 @@ for (const arquivo of readdirSync(pasta).filter((f) => f.endsWith(".json")).sort
       nome: p.nome || "",
       categoria: p.categoria || "",
       material: p.material || "",
+      publico: p.publico || "feminino",
       preco: Number(p.preco) || 0,
       precoAntigo: Number(p.precoAntigo) || 0,
       descricao: p.descricao || "",
