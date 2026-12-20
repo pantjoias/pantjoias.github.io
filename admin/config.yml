@@ -68,6 +68,16 @@ collections:
         widget: list
         hint: A primeira foto é a principal. Arraste para mudar a ordem.
         field: { label: Foto, name: foto, widget: image }
+      - label: Público
+        name: publico
+        widget: select
+        default: feminino
+        required: false
+        hint: "Unissex aparece tanto em Feminino quanto em Masculino no site."
+        options:
+          - { label: Feminino, value: feminino }
+          - { label: Masculino, value: masculino }
+          - { label: Unissex, value: unissex }
       - { label: Preço (R$), name: preco, widget: number, value_type: float, min: 0, step: 0.01, required: false, hint: "Deixe vazio para mostrar “Preço sob consulta”." }
       - { label: Preço antigo (R$), name: precoAntigo, widget: number, value_type: float, min: 0, step: 0.01, required: false, hint: "Opcional: mostra o preço riscado (desconto)." }
       - label: Material
