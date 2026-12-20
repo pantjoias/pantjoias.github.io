@@ -2,14 +2,19 @@
   "nome": "Anel Coração Prata",
   "categoria": "aneis",
   "imagens": [
-    {
-      "foto": "/img/produtos/anel-coracao-prata-1.webp"
-    }
+    "/img/produtos/anel-coracao-prata-1.webp"
   ],
-  "descricao": "Anel prateado com coração em relevo, romântico e moderno. Perfeito para usar todos os dias ou presentear. Combina com o Brinco Coração Olho de Gato Prata e com a Pulseira Riviera Prata.",
+  "preco": 25,
+  "precoAntigo": null,
+  "material": "",
+  "descricao": "Romântico e cheio de charme, o Anel Coração é perfeito para quem ama acessórios que expressam delicadeza e personalidade. Com coração em relevo e acabamento brilhante, traz um toque moderno e elegante às mãos. Ideal para usar no dia a dia, em encontros e ocasiões especiais, além de ser uma linda opção para presentear.",
   "detalhes": [],
-  "tamanhos": [],
+  "tamanhos": [
+    "Regulável"
+  ],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:23.000Z"
 }
