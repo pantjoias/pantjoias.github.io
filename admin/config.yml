@@ -1,8 +1,11 @@
 # Painel da loja Pant Joias (Sveltia CMS)
 backend:
   name: github
-  repo: pantjoias/pant-joias
+  repo: pantjoias/pantjoias.github.io
   branch: main
+  # Login com GitHub pelo serviço de autenticação do Netlify (gratuito)
+  base_url: https://api.netlify.com
+  site_domain: pant-joias.netlify.app
   commit_messages:
     create: "Nova peça: {{slug}}"
     update: "Peça atualizada: {{slug}}"
@@ -23,9 +26,9 @@ media_libraries:
         width: 1400
         height: 1400
 
-site_url: https://pant-joias.netlify.app
-display_url: https://pant-joias.netlify.app
-logo_url: https://pant-joias.netlify.app/img/logo-onca.png
+site_url: https://pantjoias.github.io
+display_url: https://pantjoias.github.io
+logo_url: https://pantjoias.github.io/img/logo-onca.png
 
 collections:
   - name: produtos
