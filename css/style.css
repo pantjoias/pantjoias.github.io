@@ -3,28 +3,32 @@
    VOICE:   joalheria de luxo, calma, muito respiro
    IDEA:    vitrine de joalheria — fundo marfim, peças sobre veludo escuro
    PICTURE: banner com peças em destaque sobre fundo escuro
-   COLOUR:  marfim #f7f3ec, tinta café-preto #1a1613, ouro champanhe #a8834f
-   TYPE:    Cormorant Garamond (títulos) + Jost (texto)
+   COLOUR:  identidade da marca — oliva escuro #3A3C15, oliva #969044,
+            terracota #C66828, creme #F8F0E6
+   TYPE:    Italiana (títulos, no lugar da Blackgold) + Great Vibes (detalhes,
+            no lugar da Aniyah) + Comfortaa (texto)
    LAYOUT:  grade larga até 1240px, faixas de cor de ponta a ponta
    ========================================================= */
 
 :root {
   color-scheme: light;
-  --marfim: #f7f3ec;
-  --marfim-2: #efe8dc;
-  --branco: #fffdf9;
-  --tinta: #1a1613;
-  --tinta-suave: #5f564d;
-  --ouro: #a8834f;
-  --ouro-escuro: #8a6a3c;
-  --ouro-claro: #d9c09a;
-  --linha: #e2d9cb;
-  --escuro: #15120f;
+  --marfim: #f8f0e6;
+  --marfim-2: #f1e5d4;
+  --branco: #fffaf3;
+  --tinta: #3a3c15;
+  --tinta-suave: #6b6b4c;
+  --ouro: #c66828;
+  --ouro-escuro: #a9551f;
+  --ouro-claro: #dcd59c;
+  --oliva: #969044;
+  --linha: #e5d9c6;
+  --escuro: #3a3c15;
   --whats: #1f9d55;
   --raio: 2px;
   --largura: 1240px;
-  --serif: "Cormorant Garamond", "Times New Roman", serif;
-  --sans: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --serif: "Italiana", "Didot", "Times New Roman", serif;
+  --sans: "Comfortaa", "Helvetica Neue", Arial, sans-serif;
+  --script: "Great Vibes", "Brush Script MT", cursive;
 }
 
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
@@ -81,7 +85,7 @@ p { margin: 0 0 1em; }
 .aviso { background: var(--escuro); color: var(--ouro-claro); text-align: center; font-size: 13px; padding: 9px 16px; letter-spacing: .03em; }
 
 /* ---------- Cabeçalho ---------- */
-.topo { position: sticky; top: 0; z-index: 50; background: rgba(247, 243, 236, .94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linha); }
+.topo { position: sticky; top: 0; z-index: 50; background: rgba(248, 240, 230, .94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linha); }
 .topo-inner { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; min-height: 76px; column-gap: 16px; padding-top: 10px; }
 .menu { grid-column: 1 / -1; display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 34px; font-size: 15px; padding: 4px 0 10px; }
 .menu a { padding: 6px 0; border-bottom: 1px solid transparent; transition: border-color .2s, color .2s; }
@@ -121,7 +125,7 @@ p { margin: 0 0 1em; }
 .hero h1 { color: var(--branco); }
 .hero h1 em { font-style: italic; color: var(--ouro-claro); }
 .hero .sobretitulo { color: var(--ouro-claro); }
-.hero p { color: #cfc6ba; font-size: 18px; max-width: 44ch; margin: 22px 0 34px; }
+.hero p { color: #e3dcc4; font-size: 18px; max-width: 44ch; margin: 22px 0 34px; }
 .hero-botoes { display: flex; gap: 14px; flex-wrap: wrap; }
 .hero .btn-claro { color: var(--branco); border-color: rgba(255, 255, 255, .5); }
 .hero .btn-claro:hover { background: var(--branco); color: var(--tinta); }
@@ -185,10 +189,10 @@ p { margin: 0 0 1em; }
 /* ---------- Faixa da marca ---------- */
 .faixa-marca { background: var(--escuro); color: var(--branco); }
 .faixa-marca .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
-.faixa-marca p { color: #cfc6ba; font-size: 17px; }
+.faixa-marca p { color: #e3dcc4; font-size: 17px; }
 .faixa-marca .sobretitulo { color: var(--ouro-claro); }
 .cuidados { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; border-top: 1px solid rgba(255, 255, 255, .14); }
-.cuidados li { padding: 18px 0; border-bottom: 1px solid rgba(255, 255, 255, .14); display: grid; grid-template-columns: 40px 1fr; gap: 12px; color: #e8e0d5; }
+.cuidados li { padding: 18px 0; border-bottom: 1px solid rgba(255, 255, 255, .14); display: grid; grid-template-columns: 40px 1fr; gap: 12px; color: #efe7d3; }
 .cuidados li span { font-family: var(--serif); font-size: 24px; color: var(--ouro-claro); line-height: 1.1; }
 @media (max-width: 760px) { .faixa-marca .container { grid-template-columns: 1fr; } }
 
@@ -282,7 +286,7 @@ p { margin: 0 0 1em; }
 @media (max-width: 900px) { .carrinho { grid-template-columns: 1fr; } .resumo { position: static; } }
 
 /* ---------- Rodapé ---------- */
-.rodape { background: var(--escuro); color: #cfc6ba; padding-block: 64px 28px; font-size: 15px; }
+.rodape { background: var(--escuro); color: #e3dcc4; padding-block: 64px 28px; font-size: 15px; }
 .rodape-grade { display: grid; grid-template-columns: 1.4fr repeat(3, minmax(0, 1fr)); gap: 32px; }
 .rodape .marca { align-items: flex-start; color: var(--branco); }
 .rodape .marca b { padding-left: 0; }
@@ -326,7 +330,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- Foto de capa ---------- */
 .hero-foto { position: relative; margin: 0; justify-self: center; width: min(100%, 470px); }
-.hero-foto::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1px solid rgba(217, 192, 154, .55); pointer-events: none; }
+.hero-foto::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1px solid rgba(220, 213, 156, .5); pointer-events: none; }
 .hero-foto img { position: relative; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; box-shadow: 0 30px 60px rgba(0, 0, 0, .45); }
 @media (max-width: 760px) {
   .hero-foto { order: -1; width: calc(100% - 18px); margin: 0 18px 30px 0; }
@@ -407,11 +411,11 @@ a.btn-add { display: flex; align-items: center; justify-content: center; }
 .produto-foto, .foto-cat, .foto-principal, .miniaturas button, .cj-foto, .item img { border-radius: var(--raio-card); overflow: hidden; }
 .miniaturas button { border-radius: 12px; }
 .produto-foto { transition: box-shadow .35s; }
-.produto:hover .produto-foto { box-shadow: 0 14px 32px rgba(26, 22, 19, .12); }
+.produto:hover .produto-foto { box-shadow: 0 14px 32px rgba(58, 60, 21, .12); }
 .selo { border-radius: 999px; padding: 5px 12px; }
 .desconto { position: absolute; top: 12px; right: 12px; z-index: 2; background: var(--ouro); color: #fff; font-size: 12px; font-weight: 500; padding: 5px 11px; border-radius: 999px; letter-spacing: .02em; }
 .cj-tag { border-radius: 999px; padding: 3px 10px; }
-.economia { display: inline-block; margin-top: 10px; font-size: 13px; color: var(--ouro-escuro); background: #f0e5d3; padding: 5px 14px; border-radius: 999px; }
+.economia { display: inline-block; margin-top: 10px; font-size: 13px; color: var(--ouro-escuro); background: #f5e2d2; padding: 5px 14px; border-radius: 999px; }
 .resumo, .cj { border-radius: 20px; }
 .info-retirada { border-radius: 14px; }
 .aviso-cartao { border-radius: 12px; }
@@ -421,11 +425,11 @@ a.btn-add { display: flex; align-items: center; justify-content: center; }
 .chip { min-height: 40px; }
 
 /* ---------- Selo À prova d'água ---------- */
-.selo-agua { position: absolute; left: 10px; bottom: 10px; z-index: 2; display: inline-flex; align-items: center; gap: 5px; background: rgba(255, 253, 249, .92); color: var(--tinta); font-size: 11.5px; font-weight: 500; padding: 5px 10px 5px 7px; border-radius: 999px; box-shadow: 0 2px 10px rgba(26, 22, 19, .1); white-space: nowrap; }
+.selo-agua { position: absolute; left: 10px; bottom: 10px; z-index: 2; display: inline-flex; align-items: center; gap: 5px; background: rgba(255, 253, 249, .92); color: var(--tinta); font-size: 11.5px; font-weight: 500; padding: 5px 10px 5px 7px; border-radius: 999px; box-shadow: 0 2px 10px rgba(58, 60, 21, .1); white-space: nowrap; }
 .selo-agua .gota { width: 15px; height: 15px; color: #3a8fb7; flex: none; }
 .selo-agua.inline { position: static; box-shadow: none; background: #eaf3f7; color: #23617d; font-size: 13px; padding: 5px 12px 5px 8px; }
 .selos-peca { display: flex; flex-wrap: wrap; gap: 8px; margin: -4px 0 14px; }
-.selos-peca .selo-agua.inline:last-child { background: #f0e5d3; color: var(--ouro-escuro); padding-left: 12px; }
+.selos-peca .selo-agua.inline:last-child { background: #f5e2d2; color: var(--ouro-escuro); padding-left: 12px; }
 @media (max-width: 600px) { .selo-agua { font-size: 10.5px; left: 8px; bottom: 8px; padding: 4px 8px 4px 6px; } .selo-agua .gota { width: 13px; height: 13px; } }
 
 /* ---------- Por que escolher ---------- */
@@ -450,3 +454,28 @@ a.btn-add { display: flex; align-items: center; justify-content: center; }
 .aviso:hover .aviso-trilho { animation-play-state: paused; }
 @keyframes aviso-rolar { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .aviso-trilho { animation-duration: 120s; } }
+
+/* =========================================================
+   Repaginação — tipografia e paleta da marca Pant Joias
+   ========================================================= */
+h1, h2, h3, .marca b { font-weight: 400; }
+h1, h2 { text-transform: uppercase; letter-spacing: .07em; line-height: 1.12; }
+h1 { font-size: clamp(36px, 5.4vw, 64px); }
+h2 { font-size: clamp(28px, 3.6vw, 42px); }
+h3 { letter-spacing: .02em; }
+.preco, .btn, .btn-add, .chip { font-weight: 600; }
+/* frases de abertura das seções em letra cursiva, como a Aniyah */
+.cabeca-secao .sobretitulo, .hero .sobretitulo, .faixa-marca .sobretitulo {
+  font-family: var(--script); font-size: clamp(28px, 3vw, 36px); line-height: 1; letter-spacing: 0; margin-bottom: 6px; color: var(--ouro);
+}
+.hero .sobretitulo, .faixa-marca .sobretitulo { color: var(--ouro-claro); }
+.hero h1 em { font-family: var(--script); font-style: normal; text-transform: none; letter-spacing: 0; font-size: 1.3em; line-height: .9; color: var(--ouro-claro); }
+.hero-foto::before { border-color: rgba(198, 104, 40, .55); }
+/* botões: oliva escuro, com destaque terracota ao passar o mouse */
+.btn:hover { background: var(--ouro); border-color: var(--ouro); }
+.btn-ouro:hover { background: var(--branco); color: var(--tinta); border-color: var(--branco); }
+.menu a:hover, .menu a.ativo { color: var(--ouro); border-color: var(--ouro); }
+.chip[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--branco); }
+.aviso { color: var(--marfim); }
+.aviso-trilho span::before { color: var(--oliva); }
+.selos-peca .selo-agua.inline:last-child { color: var(--ouro-escuro); }
