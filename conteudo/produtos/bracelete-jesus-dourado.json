@@ -1,15 +1,19 @@
 {
-  "nome": "Bracelete Jesus Dourado",
+  "nome": "Bracelete Jesus + Medalha São Bento",
   "categoria": "pulseiras",
   "imagens": [
-    {
-      "foto": "/img/produtos/bracelete-jesus-dourado-1.webp"
-    }
+    "/img/produtos/bracelete-jesus-dourado-1.webp"
   ],
-  "descricao": "Bracelete rígido dourado com a palavra JESUS gravada, uma peça cheia de fé e significado. Ideal para usar todos os dias e para presentear quem você ama. Combina com o Colar Corrente Jesus e com o Colar Escudo da Fé.",
+  "publico": "masculino",
+  "preco": 39.99,
+  "precoAntigo": 45,
+  "material": "Aço inoxidável dourado",
+  "descricao": "Uma peça especial que une beleza, fé e significado. Com a inscrição Jesus e o detalhe da Medalha de São Bento, este bracelete é perfeito para quem deseja carregar consigo um símbolo de devoção e espiritualidade. Seu design elegante combina com diferentes estilos, sendo ideal para o dia a dia ou para presentear alguém especial.",
   "detalhes": [],
   "tamanhos": [],
-  "destaque": false,
+  "selo": "Oferta",
+  "destaque": true,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:37.000Z"
 }
