@@ -105,6 +105,7 @@
   };
 
   /* ---------- ícones ---------- */
+  const GOTA = '<svg class="gota" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5C9 6.6 5.5 10.6 5.5 14.6a6.5 6.5 0 0 0 13 0C18.5 10.6 15 6.6 12 2.5Z" fill="currentColor"/><path d="m9 14.8 2 2 4-4.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const ICONE = {
     sacola: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>',
     busca: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>',
@@ -224,10 +225,11 @@
     const selo = p.selo ? `<span class="selo${p.precoAntigo ? " oferta" : ""}">${esc(p.selo)}</span>` : "";
     const pct = p.preco && p.precoAntigo > p.preco ? Math.round((1 - p.preco / p.precoAntigo) * 100) : 0;
     const desconto = pct >= 1 ? `<span class="desconto">-${pct}%</span>` : "";
+    const agua = p.provaDagua !== false ? `<span class="selo-agua">${GOTA}À prova d'água</span>` : "";
     return `
       <article class="produto">
         <a class="produto-foto" href="${url}" aria-label="${esc(p.nome)}">
-          ${selo}${desconto}
+          ${selo}${desconto}${agua}
           ${p.imagens.slice(0, 2).map((src, i) => `<img src="${esc(src)}" alt="${i ? "" : esc(p.nome)}" loading="lazy" width="800" height="800">`).join("")}
         </a>
         <div class="produto-info">
@@ -290,7 +292,7 @@
     function desenhar() {
       const c = CATEGORIAS.find((x) => x.id === estado.cat);
       $("#titulo").textContent = c ? c.nome : "Catálogo";
-      $("#frase").textContent = c ? c.frase : "Todas as peças da Pant Joias em aço inoxidável e folheados a ouro 18k.";
+      $("#frase").textContent = c ? c.frase : "Todas as peças da Pant Joias em aço inoxidável, à prova d'água e hipoalergênicas.";
       $("#migalha-atual").textContent = c ? c.nome : "Catálogo";
       document.title = `${c ? c.nome : "Catálogo"} | ${L.nome}`;
       chips.querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.cat === estado.cat));
@@ -377,6 +379,7 @@
         <div class="detalhe">
           <div class="sobretitulo">${esc(nomeCategoria(p.categoria))}${p.material ? ` · ${esc(p.material)}` : ""}</div>
           <h1>${esc(p.nome)}</h1>
+          ${p.provaDagua !== false ? `<div class="selos-peca"><span class="selo-agua inline">${GOTA}À prova d'água</span><span class="selo-agua inline">Hipoalergênica</span></div>` : ""}
           ${htmlPrecos(p)}
           ${p.preco && p.precoAntigo > p.preco ? `<span class="economia">Você economiza ${real(p.precoAntigo - p.preco)}</span>` : ""}
           <p class="descricao">${esc(p.descricao)}</p>
