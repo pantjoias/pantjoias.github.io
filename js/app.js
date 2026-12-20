@@ -375,7 +375,7 @@
           <div class="foto-principal"><img id="foto" src="${esc(p.imagens[0])}" alt="${esc(p.nome)}" width="800" height="800"></div>
         </div>
         <div class="detalhe">
-          <div class="sobretitulo">${esc(nomeCategoria(p.categoria))} · ${esc(p.material)}</div>
+          <div class="sobretitulo">${esc(nomeCategoria(p.categoria))}${p.material ? ` · ${esc(p.material)}` : ""}</div>
           <h1>${esc(p.nome)}</h1>
           ${htmlPrecos(p)}
           ${p.preco && p.precoAntigo > p.preco ? `<span class="economia">Você economiza ${real(p.precoAntigo - p.preco)}</span>` : ""}
