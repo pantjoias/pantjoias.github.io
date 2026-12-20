@@ -1,19 +1,18 @@
 {
-  "nome": "Bracelete Cravejado Baguete",
+  "nome": "Bracelete Riviera",
   "categoria": "pulseiras",
   "imagens": [
-    {
-      "foto": "/img/produtos/bracelete-cravejado-baguete-1.webp"
-    }
+    "/img/produtos/bracelete-cravejado-baguete-1.webp"
   ],
-  "descricao": "Bracelete rígido com zircônias baguete e detalhes gravados, disponível em dourado e prata. Brilho marcante para usar sozinho ou em mix. Combina com a Pulseira Riviera Fina Dourada e com o Conjunto Riviera Dourado.",
-  "detalhes": [
-    {
-      "detalhe": "Disponível em dourado e prata"
-    }
-  ],
+  "preco": 39.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Elegante e sofisticado, o Bracelete Riviera é perfeito para quem ama acessórios que se destacam. Com detalhes cravejados e acabamento refinado, proporciona um brilho especial que valoriza qualquer produção. Ideal para festas, eventos, jantares e também para dar um toque de glamour ao look do dia a dia. Uma peça versátil para composições cheias de estilo!",
+  "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:44.000Z"
 }
