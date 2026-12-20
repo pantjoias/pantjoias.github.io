@@ -2,14 +2,19 @@
   "nome": "Anel Borboleta Prata",
   "categoria": "aneis",
   "imagens": [
-    {
-      "foto": "/img/produtos/anel-borboleta-prata-1.webp"
-    }
+    "/img/produtos/anel-borboleta-prata-1.webp"
   ],
-  "descricao": "Anel prateado com borboleta em camadas e acabamento brilhante, delicado e encantador. Ideal para o dia a dia e para presentear. Combina com o Conjunto Oval Olho de Gato e com a Pulseira Berloque Prata.",
+  "preco": 25,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Delicado e encantador, o Anel Borboleta é perfeito para quem ama acessórios com detalhes especiais. Seu design em camadas com acabamento brilhante traz charme e sofisticação às mãos. Ideal para o dia a dia, encontros e ocasiões especiais, além de ser uma linda opção para presentear.",
   "detalhes": [],
-  "tamanhos": [],
+  "tamanhos": [
+    "18"
+  ],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:22.000Z"
 }
