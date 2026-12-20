@@ -81,4 +81,5 @@ collections:
         options: ["Novo", "Mais vendido", "Oferta", "Últimas unidades"]
       - { label: Destaque na página inicial, name: destaque, widget: boolean, default: false }
       - { label: Disponível na loja, name: ativo, widget: boolean, default: true, hint: "Desligue para esconder a peça sem apagar." }
+      - { label: Selo "À prova d'água", name: provaDagua, widget: boolean, default: true, required: false, hint: "Mostra o selo com gotinha na foto da peça." }
       - { label: Data de cadastro, name: data, widget: datetime, required: false, default: "{{now}}", hint: "Peças mais novas aparecem primeiro." }
