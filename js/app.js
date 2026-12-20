@@ -30,6 +30,7 @@
       nome: String(p.nome || "Peça sem nome"),
       categoria: CATEGORIAS.some((c) => c.id === p.categoria) ? p.categoria : CATEGORIAS[0].id,
       material: String(p.material || ""),
+      publico: ["masculino", "unissex"].includes(p.publico) ? p.publico : "feminino",
       preco: Number(p.preco) || 0,
       precoAntigo: Number(p.precoAntigo) > Number(p.preco) ? Number(p.precoAntigo) : 0,
       descricao: String(p.descricao || ""),
@@ -120,7 +121,8 @@
   /* ---------- cabeçalho e rodapé (iguais em todas as páginas) ---------- */
   function montarCabecalho() {
     const pagina = document.body.dataset.pagina;
-    const cat = pagina === "catalogo" ? hashAtual() : "";
+    const h = pagina === "catalogo" ? hashAtual() : "";
+    const cat = h.startsWith("masculino") ? "masculino" : h;
     const ativo = (p, c = "") => (p === pagina && c === cat ? ' class="ativo" aria-current="page"' : "");
     const aviso = L.freteGratisAcimaDe ? `Frete grátis em compras acima de ${real(L.freteGratisAcimaDe)}` : L.slogan;
     $("#cabecalho").innerHTML = `
@@ -138,6 +140,7 @@
           <nav class="menu" aria-label="Menu principal">
             <a href="index.html"${ativo("inicio")}>Início</a>
             ${CATEGORIAS.map((c) => `<a href="catalogo.html#${c.id}"${ativo("catalogo", c.id)}>${esc(c.nome)}</a>`).join("")}
+            <a href="catalogo.html#masculino"${ativo("catalogo", "masculino")}>Masculino</a>
           </nav>
         </div>
       </header>`;
@@ -220,6 +223,8 @@
     const parcela = L.parcelasSemJuros > 1 ? `<span class="parcela">${L.parcelasSemJuros}x de ${real(p.preco / L.parcelasSemJuros)} sem juros</span>` : "";
     return `<div class="precos"><span class="preco">${real(p.preco)}</span>${p.precoAntigo ? `<span class="preco-antigo">${real(p.precoAntigo)}</span>` : ""}</div>${parcela}`;
   }
+  // Público da peça: "unissex" aparece tanto no feminino quanto no masculino
+  const servePara = (p, pub) => !pub || p.publico === pub || p.publico === "unissex";
   function cartaoProduto(p) {
     const url = `produto.html#${p.id}`;
     const selo = p.selo ? `<span class="selo${p.precoAntigo ? " oferta" : ""}">${esc(p.selo)}</span>` : "";
@@ -233,7 +238,7 @@
           ${p.imagens.slice(0, 2).map((src, i) => `<img src="${esc(src)}" alt="${i ? "" : esc(p.nome)}" loading="lazy" width="800" height="800">`).join("")}
         </a>
         <div class="produto-info">
-          <span class="material">${esc(p.material)}</span>
+          <span class="material">${p.publico === "masculino" ? `Masculino${p.material ? " · " : ""}` : ""}${esc(p.material)}</span>
           <h3><a href="${url}">${esc(p.nome)}</a></h3>
           ${htmlPrecos(p)}
           ${p.preco ? `<button class="btn-add" data-add="${esc(p.id)}">${p.tamanhos ? "Escolher tamanho" : "Adicionar à sacola"}</button>`
@@ -278,7 +283,7 @@
   }
 
   function paginaCatalogo() {
-    const estado = { cat: "", busca: "", material: "", ordem: "relevancia" };
+    const estado = { cat: "", publico: "", busca: "", material: "", ordem: "relevancia" };
     const chips = $("#chips"), grade = $("#grade"), info = $("#info");
     chips.innerHTML = [{ id: "", nome: "Todas" }, ...CATEGORIAS].map((c) => `<button class="chip" data-cat="${c.id}" aria-pressed="false">${esc(c.nome)}</button>`).join("");
     function materiais() {
@@ -291,13 +296,18 @@
 
     function desenhar() {
       const c = CATEGORIAS.find((x) => x.id === estado.cat);
-      $("#titulo").textContent = c ? c.nome : "Catálogo";
-      $("#frase").textContent = c ? c.frase : "Todas as peças da Pant Joias em aço inoxidável, à prova d'água e hipoalergênicas.";
-      $("#migalha-atual").textContent = c ? c.nome : "Catálogo";
-      document.title = `${c ? c.nome : "Catálogo"} | ${L.nome}`;
+      const nomePub = { masculino: "Masculino", feminino: "Feminino" }[estado.publico] || "";
+      const titulo = c ? (nomePub ? `${c.nome} · ${nomePub}` : c.nome) : nomePub || "Catálogo";
+      $("#titulo").textContent = titulo;
+      $("#frase").textContent = estado.publico === "masculino" ? "Peças masculinas em aço inoxidável, à prova d'água e hipoalergênicas."
+        : c ? c.frase : "Todas as peças da Pant Joias em aço inoxidável, à prova d'água e hipoalergênicas.";
+      $("#migalha-atual").textContent = titulo;
+      document.title = `${titulo} | ${L.nome}`;
+      $("#publico").value = estado.publico;
       chips.querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.cat === estado.cat));
 
       let lista = PRODUTOS.filter((p) =>
+        servePara(p, estado.publico) &&
         (!estado.cat || p.categoria === estado.cat) &&
         (!estado.material || p.material === estado.material) &&
         (!estado.busca || normal(`${p.nome} ${p.material} ${p.descricao} ${nomeCategoria(p.categoria)}`).includes(normal(estado.busca))));
@@ -314,11 +324,14 @@
     }
     function irPara(cat) {
       estado.cat = cat;
-      history.replaceState(null, "", cat ? `#${cat}` : location.pathname);
+      const hash = [estado.publico, cat].filter(Boolean).join("/");
+      history.replaceState(null, "", hash ? `#${hash}` : location.pathname);
       montarCabecalho(); atualizarContador(); desenhar();
     }
     function lerHash() {
-      const h = hashAtual();
+      const partes = hashAtual().split("/");
+      estado.publico = ["masculino", "feminino"].includes(partes[0]) ? partes.shift() : "";
+      const h = partes[0] || "";
       if (h === "busca") { estado.cat = ""; setTimeout(() => $("#busca").focus(), 50); }
       else estado.cat = CATEGORIAS.some((c) => c.id === h) ? h : "";
       montarCabecalho(); atualizarContador(); materiais(); desenhar();
@@ -326,6 +339,7 @@
     chips.addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (b) irPara(b.dataset.cat); });
     $("#busca").addEventListener("input", (e) => { estado.busca = e.target.value.trim(); desenhar(); });
     $("#material").addEventListener("change", (e) => { estado.material = e.target.value; desenhar(); });
+    $("#publico").addEventListener("change", (e) => { estado.publico = e.target.value; irPara(estado.cat); });
     $("#ordem").addEventListener("change", (e) => { estado.ordem = e.target.value; desenhar(); });
     window.addEventListener("hashchange", lerHash);
     lerHash();
@@ -342,7 +356,7 @@
     conjuntos: ["aneis", "pulseiras", "brincos"],
   };
   function escolherCompreJunto(p) {
-    const ok = (x) => x.id !== p.id && x.preco > 0 && !x.tamanhos;
+    const ok = (x) => x.id !== p.id && x.preco > 0 && !x.tamanhos && servePara(x, p.publico === "unissex" ? "" : p.publico);
     const escolhidos = [];
     for (const cat of COMBINA[p.categoria] || []) {
       const op = PRODUTOS.filter((x) => x.categoria === cat && ok(x));
@@ -377,7 +391,7 @@
           <div class="foto-principal"><img id="foto" src="${esc(p.imagens[0])}" alt="${esc(p.nome)}" width="800" height="800"></div>
         </div>
         <div class="detalhe">
-          <div class="sobretitulo">${esc(nomeCategoria(p.categoria))}${p.material ? ` · ${esc(p.material)}` : ""}</div>
+          <div class="sobretitulo">${esc(nomeCategoria(p.categoria))}${p.publico === "masculino" ? " · Masculino" : ""}${p.material ? ` · ${esc(p.material)}` : ""}</div>
           <h1>${esc(p.nome)}</h1>
           ${p.provaDagua !== false ? `<div class="selos-peca"><span class="selo-agua inline">${GOTA}À prova d'água</span><span class="selo-agua inline">Hipoalergênica</span></div>` : ""}
           ${htmlPrecos(p)}
@@ -469,8 +483,9 @@
 
       // ---- Confira também: mesma categoria primeiro, depois outras peças ----
       const usados = new Set([p.id, ...juntos.map((x) => x.id)]);
-      const mesma = PRODUTOS.filter((x) => x.categoria === p.categoria && !usados.has(x.id));
-      const outras = PRODUTOS.filter((x) => x.categoria !== p.categoria && !usados.has(x.id)).sort((a, b) => (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0));
+      const combina = (x) => !usados.has(x.id) && servePara(x, p.publico === "unissex" ? "" : p.publico);
+      const mesma = PRODUTOS.filter((x) => x.categoria === p.categoria && combina(x));
+      const outras = PRODUTOS.filter((x) => x.categoria !== p.categoria && combina(x)).sort((a, b) => (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0));
       const confira = [...mesma, ...outras].slice(0, 8);
       $("#secao-confira").hidden = !confira.length;
       $("#relacionados").innerHTML = confira.map(cartaoProduto).join("");
