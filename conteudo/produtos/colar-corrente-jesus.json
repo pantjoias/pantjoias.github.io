@@ -1,15 +1,19 @@
 {
-  "nome": "Colar Corrente Jesus",
+  "nome": "Corrente Piastrine Jesus",
   "categoria": "colares",
   "imagens": [
-    {
-      "foto": "/img/produtos/colar-corrente-jesus-1.webp"
-    }
+    "/img/produtos/colar-corrente-jesus-1.webp"
   ],
-  "descricao": "Corrente dourada com plaquinhas gravadas com a palavra JESUS, delicada e cheia de fé. Perfeita para usar todos os dias e para presentear. Combina com o Bracelete Jesus Dourado e com o Colar Escudo da Fé.",
+  "publico": "masculino",
+  "preco": 45,
+  "precoAntigo": 49.99,
+  "material": "",
+  "descricao": "Corrente dourada com plaquinhas gravadas com a palavra JESUS, delicada e cheia de fé. Perfeita para usar todos os dias e para presentear. Combina com o Bracelete Jesus Dourado.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "Oferta",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:19.000Z"
 }
