@@ -1,15 +1,19 @@
 {
-  "nome": "Brinco Nó Vazado Prata",
+  "nome": "Brinco Dani",
   "categoria": "brincos",
   "imagens": [
-    {
-      "foto": "/img/produtos/brinco-no-vazado-prata-1.webp"
-    }
+    "/img/produtos/brinco-no-vazado-prata-1.webp"
   ],
-  "descricao": "Brinco prateado com fios entrelaçados em nó vazado, moderno e cheio de estilo. Ideal para dar destaque ao look sem exageros. Combina com o Conjunto Cordão Baiano Prata e com o Anel Borboleta Prata.",
+  "publico": "feminino",
+  "preco": 23.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Brinco prateado com fios entrelaçados em nó vazado, moderno e cheio de estilo. Ideal para dar destaque ao look sem exageros.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:40.000Z"
 }
