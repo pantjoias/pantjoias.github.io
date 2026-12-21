@@ -2,17 +2,18 @@
   "nome": "Pulseira Riviera Gold",
   "categoria": "pulseiras",
   "imagens": [
-    {
-      "foto": "/img/produtos/pulseira-riviera-gold-1.webp"
-    }
+    "/img/produtos/pulseira-riviera-gold-1.webp"
   ],
+  "publico": "feminino",
   "preco": 35,
   "precoAntigo": 45,
   "material": "Aço inoxidável",
   "descricao": "Elegante e sofisticada, a Pulseira Gold é perfeita para quem ama acessórios que se destacam. Toda cravejada com zircônias, proporciona um brilho delicado e especial, valorizando qualquer produção. Ideal para festas, eventos, jantares e também para dar um toque de glamour ao look do dia a dia.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "Oferta",
   "destaque": true,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-10T19:13:20.000Z"
 }
