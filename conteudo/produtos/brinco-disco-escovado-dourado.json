@@ -1,15 +1,19 @@
 {
-  "nome": "Brinco Disco Escovado Dourado",
+  "nome": "Brinco Manu",
   "categoria": "brincos",
   "imagens": [
-    {
-      "foto": "/img/produtos/brinco-disco-escovado-dourado-1.webp"
-    }
+    "/img/produtos/brinco-disco-escovado-dourado-1.webp"
   ],
-  "descricao": "Brinco em disco dourado com acabamento escovado e design geométrico. Minimalista e sofisticado, vai do trabalho ao jantar. Combina com o Colar Gravata Dourado e com o Bracelete Jesus Dourado.",
+  "publico": "feminino",
+  "preco": 23.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
+  "descricao": "Brinco dourado com design geométrico e acabamento liso e espelhado. Uma peça moderna, elegante e minimalista, perfeita para quem gosta de acessórios delicados, mas que se destacam. Ideal para o dia a dia, passeios e ocasiões especiais. Combina facilmente com colares e pulseiras douradas.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:47.000Z"
 }
