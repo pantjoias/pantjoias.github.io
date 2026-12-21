@@ -1,15 +1,19 @@
 {
-  "nome": "Brinco Coração Olho de Gato Prata",
+  "nome": "Brinco Duda",
   "categoria": "brincos",
   "imagens": [
-    {
-      "foto": "/img/produtos/brinco-coracao-olho-de-gato-prata-1.webp"
-    }
+    "/img/produtos/brinco-coracao-olho-de-gato-prata-1.webp"
   ],
-  "descricao": "Brinco de coração prateado com pedra olho de gato, suave e encantador. Perfeito para looks delicados no dia a dia. Combina com o Conjunto Oval Olho de Gato e com o Anel Coração Prata.",
+  "publico": "feminino",
+  "preco": 23.99,
+  "precoAntigo": null,
+  "material": "",
+  "descricao": "Delicado e encantador, o Brinco Duda é perfeito para quem ama acessórios românticos e atemporais. Com design em formato de coração e acabamento prateado, traz charme e elegância na medida certa. Ideal para o dia a dia, encontros e ocasiões especiais, além de ser uma linda opção para presentear alguém especial.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:41.000Z"
 }
