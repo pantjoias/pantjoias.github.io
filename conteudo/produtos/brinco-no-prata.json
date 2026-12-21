@@ -1,15 +1,19 @@
 {
-  "nome": "Brinco Nó Prata",
+  "nome": "Brinco Cris",
   "categoria": "brincos",
   "imagens": [
-    {
-      "foto": "/img/produtos/brinco-no-prata-1.webp"
-    }
+    "/img/produtos/brinco-no-prata-1.webp"
   ],
-  "descricao": "Brinco em formato de nó prateado, discreto e elegante para todos os momentos. Perfeito para o trabalho e o dia a dia. Combina com o Conjunto Ponto de Luz Prata e com a Pulseira Riviera Prata.",
+  "publico": "feminino",
+  "preco": 23.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Brinco em aço inoxidável na tonalidade prata, com design entrelaçado que transmite charme, sofisticação e personalidade. Seu acabamento polido proporciona um brilho elegante, tornando a peça perfeita para valorizar desde produções casuais até composições mais refinadas. Um acessório atemporal para quem aprecia elegância nos detalhes.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:39.000Z"
 }
