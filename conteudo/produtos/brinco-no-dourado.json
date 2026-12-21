@@ -1,15 +1,19 @@
 {
-  "nome": "Brinco Nó Dourado",
+  "nome": "Brinco Cris",
   "categoria": "brincos",
   "imagens": [
-    {
-      "foto": "/img/produtos/brinco-no-dourado-1.webp"
-    }
+    "/img/produtos/brinco-no-dourado-1.webp"
   ],
+  "publico": "feminino",
+  "preco": 23.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
   "descricao": "Brinco em formato de nó dourado, um clássico elegante que nunca sai de moda. Ideal para o trabalho, encontros e ocasiões especiais. Combina com o Colar Gravata Dourado e com o Bracelete Cravejado Baguete.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:42.000Z"
 }
