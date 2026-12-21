@@ -1,15 +1,19 @@
 {
-  "nome": "Brinco Triângulo Texturizado",
+  "nome": "Brinco Pirâmide",
   "categoria": "brincos",
   "imagens": [
-    {
-      "foto": "/img/produtos/brinco-triangulo-texturizado-1.webp"
-    }
+    "/img/produtos/brinco-triangulo-texturizado-1.webp"
   ],
-  "descricao": "Maxi brinco dourado em formato triangular com relevo canelado, moderno e marcante. Perfeito para quem gosta de acessórios statement em festas e eventos. Combina com o Colar Corrente Jesus e com a Pulseira Elos Retangulares Dourada.",
+  "publico": "feminino",
+  "preco": 23.9,
+  "precoAntigo": null,
+  "material": "",
+  "descricao": "Brinco dourado com design geométrico e detalhes em relevo, que conferem textura, personalidade e sofisticação à peça. Seu formato marcante e acabamento brilhante criam uma combinação perfeita entre modernidade e elegância. Ideal para destacar produções clássicas ou elevar looks contemporâneos com um toque de requinte.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:48.000Z"
 }
