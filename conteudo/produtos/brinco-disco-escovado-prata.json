@@ -1,15 +1,19 @@
 {
-  "nome": "Brinco Disco Escovado Prata",
+  "nome": "Brinco Manu",
   "categoria": "brincos",
   "imagens": [
-    {
-      "foto": "/img/produtos/brinco-disco-escovado-prata-1.webp"
-    }
+    "/img/produtos/brinco-disco-escovado-prata-1.webp"
   ],
-  "descricao": "Brinco em disco prateado com acabamento escovado e design geométrico, moderno e elegante. Ideal para looks minimalistas. Combina com o Conjunto Cordão Baiano Prata e com o Anel Coração Prata.",
+  "publico": "feminino",
+  "preco": 23.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Brinco em aço inoxidável na tonalidade prata, com design geométrico e acabamento polido que realça sua elegância e modernidade. Uma peça minimalista e atemporal, ideal para quem aprecia acessórios sofisticados. Perfeito para complementar looks do dia a dia ou adicionar um toque de delicadeza a produções especiais.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:46.000Z"
 }
