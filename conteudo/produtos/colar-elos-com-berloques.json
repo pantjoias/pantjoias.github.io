@@ -1,15 +1,19 @@
 {
-  "nome": "Colar Elos com Berloques",
+  "nome": "Colar Sol e Lua",
   "categoria": "colares",
   "imagens": [
-    {
-      "foto": "/img/produtos/colar-elos-com-berloques-1.webp"
-    }
+    "/img/produtos/colar-elos-com-berloques-1.webp"
   ],
+  "publico": "feminino",
+  "preco": 39.9,
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
   "descricao": "Corrente de elos dourada com berloques de lua, sol e pérola, moderna e cheia de charme. Ideal para looks despojados e para quem ama acessórios com significado. Combina com o Trio de Argolas Douradas e com a Pulseira Elos Retangulares Dourada.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "Novo",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:24.000Z"
 }
