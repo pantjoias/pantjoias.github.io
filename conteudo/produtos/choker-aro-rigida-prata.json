@@ -2,16 +2,19 @@
   "nome": "Choker Aro Rígida Prata",
   "categoria": "colares",
   "imagens": [
-    {
-      "foto": "/img/produtos/choker-aro-rigida-prata-1.webp"
-    }
+    "/img/produtos/choker-aro-rigida-prata-1.webp"
   ],
+  "publico": "feminino",
   "preco": 39.99,
+  "estoque": 1,
+  "precoAntigo": null,
   "material": "Aço inoxidável",
   "descricao": "Com design minimalista e elegante, o Choker Aro é aquele acessório versátil que transforma qualquer produção. Perfeito para o dia a dia ou ocasiões especiais, combina facilmente com diferentes estilos e decotes. Uma peça atemporal para quem ama sofisticação nos pequenos detalhes.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-10T19:13:20.000Z"
 }
