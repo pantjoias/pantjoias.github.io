@@ -1,19 +1,19 @@
 {
-  "nome": "Conjunto Ponto de Luz Prata",
+  "nome": "Conjunto Cristal",
   "categoria": "conjuntos",
   "imagens": [
-    {
-      "foto": "/img/produtos/conjunto-ponto-de-luz-prata-1.webp"
-    }
+    "/img/produtos/conjunto-ponto-de-luz-prata-1.webp"
   ],
-  "descricao": "Colar fino com ponto de luz e brincos combinando, delicado e atemporal. Ideal para usar todos os dias ou presentear. Combina com o Trio Ponto de Luz e com a Pulseira Riviera Prata.",
-  "detalhes": [
-    {
-      "detalhe": "Acompanha colar e par de brincos"
-    }
-  ],
+  "publico": "feminino",
+  "preco": 39.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Conjunto prateado composto por colar e brincos com delicados cristais lapidados, que refletem a luz e proporcionam um brilho encantador. Seu design elegante e minimalista une delicadeza e sofisticação, tornando a peça perfeita para valorizar o visual em ocasiões especiais ou acrescentar um toque de requinte às produções do dia a dia.",
+  "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:49.000Z"
 }
