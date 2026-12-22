@@ -2,18 +2,18 @@
   "nome": "Conjunto Cordão Baiano Prata",
   "categoria": "conjuntos",
   "imagens": [
-    {
-      "foto": "/img/produtos/conjunto-cordao-baiano-prata-1.webp"
-    }
+    "/img/produtos/conjunto-cordao-baiano-prata-1.webp"
   ],
-  "descricao": "Cordão baiano prateado com pulseira combinando, versátil e elegante. Perfeito para o dia a dia e para quem prefere o prata. Combina com o Brinco Disco Escovado Prata e com o Brinco Nó Vazado Prata.",
-  "detalhes": [
-    {
-      "detalhe": "Acompanha colar e pulseira"
-    }
-  ],
+  "publico": "masculino",
+  "preco": 68.9,
+  "precoAntigo": null,
+  "material": "",
+  "descricao": "Conjunto prata composto por colar e pulseira com design clássico em trama estilo cordão baiano. Seu acabamento brilhante e entrelaçado proporciona um visual sofisticado e atemporal, perfeito para quem aprecia acessórios elegantes e marcantes. Uma combinação versátil que valoriza qualquer produção, do casual ao elegante, trazendo harmonia e requinte em cada detalhe.",
+  "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:17.000Z"
 }
