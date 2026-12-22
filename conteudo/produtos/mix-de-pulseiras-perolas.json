@@ -1,19 +1,19 @@
 {
-  "nome": "Mix de Pulseiras Pérolas",
+  "nome": "Trio de Pulseiras",
   "categoria": "pulseiras",
   "imagens": [
-    {
-      "foto": "/img/produtos/mix-de-pulseiras-perolas-1.webp"
-    }
+    "/img/produtos/mix-de-pulseiras-perolas-1.webp"
   ],
-  "descricao": "Mix delicado com corrente fina, pulseira de coração com zircônia e pulseira de pérolas, para um visual romântico e elegante. Perfeito para o dia a dia e ocasiões especiais. Combina com o Conjunto Pérolas Dourado e com o Kit Brincos Coração de Pérola.",
-  "detalhes": [
-    {
-      "detalhe": "Composição de 3 peças"
-    }
-  ],
+  "publico": "feminino",
+  "preco": 64.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
+  "descricao": "Trio de pulseiras douradas que combina delicadeza, brilho e sofisticação em uma composição harmoniosa. Formado por uma pulseira de design minimalista, uma com delicado ponto de luz e outra adornada com pérolas, o conjunto proporciona um visual elegante e feminino. Perfeito para criar combinações versáteis e valorizar o pulso com charme em qualquer ocasião.",
+  "detalhes": [],
   "tamanhos": [],
+  "selo": "Novo",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:54.000Z"
 }
