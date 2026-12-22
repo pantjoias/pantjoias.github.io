@@ -1,15 +1,19 @@
 {
-  "nome": "Pulseira Riviera Fina Dourada",
+  "nome": "Pulseira Riviera Cristal Dourado",
   "categoria": "pulseiras",
   "imagens": [
-    {
-      "foto": "/img/produtos/pulseira-riviera-fina-dourada-1.webp"
-    }
+    "/img/produtos/pulseira-riviera-fina-dourada-1.webp"
   ],
-  "descricao": "Pulseira riviera dourada com uma fileira de zircônias, delicada e cheia de brilho. Perfeita para usar sozinha ou em mix com braceletes. Combina com o Conjunto Riviera Dourado e com o Bracelete Cravejado Baguete.",
+  "publico": "feminino",
+  "preco": 29.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
+  "descricao": "Elegante e delicada, a Pulseira Riviera Dourada apresenta uma sequência de cristais brilhantes que proporcionam um toque de sofisticação e luminosidade ao visual. Uma peça atemporal, perfeita para valorizar produções especiais ou acrescentar elegância ao dia a dia. Ideal para usar sozinha ou em combinações com outras pulseiras.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:32.000Z"
 }
