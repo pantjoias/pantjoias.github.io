@@ -1,19 +1,19 @@
 {
-  "nome": "Conjunto Riviera Prata",
+  "nome": "Conjunto Estrela Prata",
   "categoria": "conjuntos",
   "imagens": [
-    {
-      "foto": "/img/produtos/conjunto-riviera-prata-1.webp"
-    }
+    "/img/produtos/conjunto-riviera-prata-1.webp"
   ],
-  "descricao": "Colar riviera todo cravejado com zircônias e brincos ponto de luz, um conjunto clássico que ilumina o rosto. Ideal para festas, casamentos e formaturas. Combina com a Pulseira Riviera Prata para um visual completo.",
-  "detalhes": [
-    {
-      "detalhe": "Acompanha colar e par de brincos"
-    }
-  ],
+  "publico": "feminino",
+  "preco": 59.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Conjunto prateado composto por colar e brincos com aplicação de cristais brilhantes, que proporcionam luminosidade e sofisticação à composição. Seu design delicado e elegante valoriza o colo e ilumina o visual com um toque de glamour. Perfeito para festas, celebrações e ocasiões especiais, além de ser uma excelente escolha para presentear com elegância.",
+  "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:53.000Z"
 }
