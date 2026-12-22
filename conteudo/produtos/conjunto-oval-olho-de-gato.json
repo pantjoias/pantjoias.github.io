@@ -1,19 +1,19 @@
 {
-  "nome": "Conjunto Oval Olho de Gato",
+  "nome": "Conjunto Bela",
   "categoria": "conjuntos",
   "imagens": [
-    {
-      "foto": "/img/produtos/conjunto-oval-olho-de-gato-1.webp"
-    }
+    "/img/produtos/conjunto-oval-olho-de-gato-1.webp"
   ],
-  "descricao": "Colar com pingente oval em pedra olho de gato e brincos combinando, com brilho leitoso e elegante. Perfeito para trabalho, jantares e ocasiões especiais. Combina com o Brinco Coração Olho de Gato Prata e com o Anel Borboleta Prata.",
-  "detalhes": [
-    {
-      "detalhe": "Acompanha colar e par de brincos"
-    }
-  ],
+  "publico": "feminino",
+  "preco": 44.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Conjunto prateado composto por colar com pingente oval e brincos delicados, ambos com detalhes em acabamento bicolor que conferem charme e sofisticação às peças. Uma combinação harmoniosa e elegante, perfeita para quem aprecia acessórios clássicos com um toque moderno. Ideal para presentear ou complementar produções do dia a dia e ocasiões especiais.",
+  "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:50.000Z"
 }
