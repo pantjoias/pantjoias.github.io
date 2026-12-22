@@ -1,15 +1,19 @@
 {
-  "nome": "Corrente Bolinhas",
+  "nome": "Tornozeleira Bolinhas",
   "categoria": "colares",
   "imagens": [
-    {
-      "foto": "/img/produtos/corrente-bolinhas-1.webp"
-    }
+    "/img/produtos/corrente-bolinhas-1.webp"
   ],
-  "descricao": "Corrente fina com pequenas bolinhas ao longo do fio, discreta e versátil. Ótima para usar sozinha ou em composição com outros colares. Combina com o Colar Gravatinha Bolinhas Prata e com a Tornozeleira Bolinhas.",
+  "publico": "feminino",
+  "preco": 24.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Tornozeleira delicada com pequenas esferas distribuídas ao longo da corrente, proporcionando um charme sutil e sofisticado. Seu design minimalista e atemporal é perfeito para valorizar os tornozelos com leveza e elegância. Disponível nas tonalidades dourada e prata, é ideal para complementar looks casuais, produções de verão e combinações com outros acessórios.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:38.000Z"
 }
