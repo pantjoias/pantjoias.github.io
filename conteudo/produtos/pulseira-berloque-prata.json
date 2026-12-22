@@ -1,15 +1,19 @@
 {
-  "nome": "Pulseira Berloque Prata",
+  "nome": "Pulseira Pant Pandora",
   "categoria": "pulseiras",
   "imagens": [
-    {
-      "foto": "/img/produtos/pulseira-berloque-prata-1.webp"
-    }
+    "/img/produtos/pulseira-berloque-prata-1.webp"
   ],
-  "descricao": "Pulseira prateada em malha flexível com trava, pronta para receber seus berloques favoritos. Um presente especial para começar uma coleção de lembranças. Combina com o Anel Borboleta Prata e com o Anel Coração Prata.",
+  "publico": "feminino",
+  "preco": 59.99,
+  "precoAntigo": 99.99,
+  "material": "Aço inoxidável",
+  "descricao": "Pulseira prateada com design clássico em malha flexível, inspirada no estilo Pandora. Seu acabamento elegante e estrutura delicada oferecem a base perfeita para composições personalizadas com berloques e pingentes. Uma peça versátil e atemporal, ideal para expressar seu estilo e criar combinações únicas para todas as ocasiões.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:27.000Z"
 }
