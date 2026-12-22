@@ -1,15 +1,19 @@
 {
-  "nome": "Colar Gravatinha Bolinhas Prata",
+  "nome": "Colar Y C/ Esferas",
   "categoria": "colares",
   "imagens": [
-    {
-      "foto": "/img/produtos/colar-gravatinha-bolinhas-prata-1.webp"
-    }
+    "/img/produtos/colar-gravatinha-bolinhas-prata-1.webp"
   ],
-  "descricao": "Colar gravatinha prateado com bolinhas ao longo da corrente, moderno e alongado, que valoriza o decote. Ideal para o dia a dia e para looks com decote em V. Combina com a Tornozeleira Bolinhas e com o Brinco Nó Prata.",
+  "publico": "feminino",
+  "preco": 34.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Colar prateado com design delicado e contemporâneo, adornado por pequenas esferas distribuídas ao longo da corrente e um elegante caimento em formato Y. Seu visual moderno e sofisticado valoriza o colo, proporcionando movimento e charme à composição. Ideal para ocasiões especiais ou para transformar produções do dia a dia com um toque de elegância e personalidade.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "Novo",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:33.000Z"
 }
