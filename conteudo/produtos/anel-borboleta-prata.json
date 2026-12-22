@@ -4,6 +4,7 @@
   "imagens": [
     "/img/produtos/anel-borboleta-prata-1.webp"
   ],
+  "publico": "feminino",
   "preco": 25,
   "precoAntigo": null,
   "material": "Aço inoxidável",
@@ -13,7 +14,7 @@
     "18"
   ],
   "selo": "",
-  "destaque": false,
+  "destaque": true,
   "ativo": true,
   "provaDagua": true,
   "data": "2026-12-20T12:59:22.000Z"
