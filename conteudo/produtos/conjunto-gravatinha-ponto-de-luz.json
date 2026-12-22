@@ -4,6 +4,7 @@
   "imagens": [
     "/img/produtos/conjunto-gravatinha-ponto-de-luz-1.webp"
   ],
+  "publico": "feminino",
   "preco": 39.99,
   "precoAntigo": null,
   "material": "Aço inoxidável",
@@ -14,6 +15,7 @@
   "tamanhos": [],
   "selo": "",
   "destaque": false,
-  "ativo": true,
+  "ativo": false,
+  "provaDagua": true,
   "data": "2026-12-10T19:13:20.000Z"
 }
