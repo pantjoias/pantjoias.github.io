@@ -2,18 +2,18 @@
   "nome": "Conjunto Cordão Baiano Dourado",
   "categoria": "conjuntos",
   "imagens": [
-    {
-      "foto": "/img/produtos/conjunto-cordao-baiano-dourado-1.webp"
-    }
+    "/img/produtos/conjunto-cordao-baiano-dourado-1.webp"
   ],
-  "descricao": "Cordão baiano dourado com pulseira combinando, um clássico torcido cheio de brilho. Ideal para usar todos os dias e em composições. Combina com o Brinco Nó Dourado e com o Trio de Argolas Douradas.",
-  "detalhes": [
-    {
-      "detalhe": "Acompanha colar e pulseira"
-    }
-  ],
+  "publico": "masculino",
+  "preco": 68.9,
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
+  "descricao": "Conjunto dourado composto por colar e pulseira com design clássico em trama estilo cordão baiano. Seu acabamento brilhante e entrelaçado proporciona um visual sofisticado e atemporal, perfeito para quem aprecia acessórios elegantes e marcantes. Uma combinação versátil que valoriza qualquer produção, do casual ao elegante, trazendo harmonia e requinte em cada detalhe.",
+  "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:18.000Z"
 }
