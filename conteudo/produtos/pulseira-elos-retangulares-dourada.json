@@ -1,15 +1,21 @@
 {
-  "nome": "Pulseira Elos Retangulares Dourada",
+  "nome": "Pulseira Masculina Elo Cartier",
   "categoria": "pulseiras",
   "imagens": [
-    {
-      "foto": "/img/produtos/pulseira-elos-retangulares-dourada-1.webp"
-    }
+    "/img/produtos/pulseira-elos-retangulares-dourada-1.webp"
   ],
+  "publico": "masculino",
+  "preco": 29.99,
+  "precoAntigo": 37.99,
+  "material": "Aço inoxidável dourado",
   "descricao": "Pulseira dourada com elos retangulares, moderna e com presença na medida certa. Perfeita para usar sozinha ou em mix com braceletes. Combina com o Colar Elos Retangulares Dourado e com o Trio de Argolas Douradas.",
-  "detalhes": [],
+  "detalhes": [
+    "17cm + 5cm de comprimento"
+  ],
   "tamanhos": [],
+  "selo": "Oferta",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:21.000Z"
 }
