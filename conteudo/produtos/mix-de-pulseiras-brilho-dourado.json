@@ -1,19 +1,19 @@
 {
-  "nome": "Mix de Pulseiras Brilho Dourado",
+  "nome": "Mix de Pulseiras + Bracelete",
   "categoria": "pulseiras",
   "imagens": [
-    {
-      "foto": "/img/produtos/mix-de-pulseiras-brilho-dourado-1.webp"
-    }
+    "/img/produtos/mix-de-pulseiras-brilho-dourado-1.webp"
   ],
-  "descricao": "Composição pronta com pulseira de ponto de luz, riviera de zircônias e bracelete cravejado, para um pulso cheio de brilho. Ideal para festas, eventos e para elevar o look do dia a dia. Combina com o Conjunto Riviera Dourado e com o Brinco Pérola Clássico.",
-  "detalhes": [
-    {
-      "detalhe": "Composição de 3 peças"
-    }
-  ],
+  "publico": "feminino",
+  "preco": 74.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
+  "descricao": "Uma combinação sofisticada que une delicadeza e brilho em perfeita harmonia. Composto por pulseira de corrente fina com ponto de luz, pulseira cravejada de cristais e bracelete com detalhes geométricos e acabamento bicolor. Uma composição moderna e elegante, ideal para valorizar o visual e adicionar um toque de requinte às produções do dia a dia ou ocasiões especiais.",
+  "detalhes": [],
   "tamanhos": [],
-  "destaque": false,
+  "selo": "Novo",
+  "destaque": true,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:55.000Z"
 }
