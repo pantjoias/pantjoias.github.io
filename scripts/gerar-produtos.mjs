@@ -16,6 +16,7 @@ for (const arquivo of readdirSync(pasta).filter((f) => f.endsWith(".json")).sort
       material: p.material || "",
       publico: p.publico || "feminino",
       preco: Number(p.preco) || 0,
+      estoque: p.estoque === undefined || p.estoque === null || p.estoque === "" ? null : Number(p.estoque),
       precoAntigo: Number(p.precoAntigo) || 0,
       descricao: p.descricao || "",
       detalhes: (p.detalhes || []).map((d) => (typeof d === "string" ? d : d && d.detalhe)).filter(Boolean),
