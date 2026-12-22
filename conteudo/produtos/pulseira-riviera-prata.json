@@ -1,15 +1,19 @@
 {
-  "nome": "Pulseira Riviera Prata",
+  "nome": "Pulseira Riviera Cristal Prata",
   "categoria": "pulseiras",
   "imagens": [
-    {
-      "foto": "/img/produtos/pulseira-riviera-prata-1.webp"
-    }
+    "/img/produtos/pulseira-riviera-prata-1.webp"
   ],
-  "descricao": "Pulseira riviera prateada com zircônias em toda a volta, um clássico que ilumina o pulso. Ideal para festas e para o dia a dia. Combina com o Conjunto Riviera Prata e com o Trio Ponto de Luz.",
+  "publico": "feminino",
+  "preco": 29.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Delicada e sofisticada, a Pulseira Riviera Prata é composta por uma sequência de cristais brilhantes que refletem a luz com elegância. Seu design clássico e atemporal é perfeito para realçar o visual em ocasiões especiais ou trazer um toque de requinte ao dia a dia. Fica encantadora usada sozinha ou em mix com outras pulseiras.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:31.000Z"
 }
