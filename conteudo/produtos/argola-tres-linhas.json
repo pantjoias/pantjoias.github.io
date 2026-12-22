@@ -2,16 +2,18 @@
   "nome": "Argola Três Linhas",
   "categoria": "brincos",
   "imagens": [
-    {
-      "foto": "/img/produtos/argola-tres-linhas-1.webp"
-    }
+    "/img/produtos/argola-tres-linhas-1.webp"
   ],
+  "publico": "feminino",
   "preco": 23.99,
-  "material": "Aço inoxidável",
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
   "descricao": "Com design moderno e elegante, essa argola é perfeita para quem ama acessórios que unem estilo e sofisticação. Ideal para o dia a dia, trabalho, passeios e ocasiões especiais. Uma peça versátil que valoriza qualquer produção, trazendo um toque de charme e elegância ao visual.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-10T21:56:00.000Z"
 }
