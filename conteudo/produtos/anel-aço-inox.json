@@ -4,6 +4,7 @@
   "imagens": [
     "/img/produtos/Anel Aço Inox.webp"
   ],
+  "publico": "feminino",
   "preco": 25,
   "precoAntigo": null,
   "material": "Aço inoxidável",
@@ -13,7 +14,8 @@
     "20"
   ],
   "selo": "",
-  "destaque": true,
+  "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-10T21:49:00"
 }
