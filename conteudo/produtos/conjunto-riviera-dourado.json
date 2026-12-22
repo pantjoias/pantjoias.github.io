@@ -1,19 +1,19 @@
 {
-  "nome": "Conjunto Riviera Dourado",
+  "nome": "Conjunto Estrela",
   "categoria": "conjuntos",
   "imagens": [
-    {
-      "foto": "/img/produtos/conjunto-riviera-dourado-1.webp"
-    }
+    "/img/produtos/conjunto-riviera-dourado-1.webp"
   ],
-  "descricao": "Colar riviera dourado cravejado com zircônias e brincos ponto de luz, sofisticado do jeito certo. Perfeito para festas e eventos especiais. Combina com a Pulseira Riviera Fina Dourada e com o Bracelete Cravejado.",
-  "detalhes": [
-    {
-      "detalhe": "Acompanha colar e par de brincos"
-    }
-  ],
+  "publico": "feminino",
+  "preco": 59.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
+  "descricao": "Conjunto dourado composto por colar e brincos com aplicação de cristais brilhantes, que proporcionam luminosidade e sofisticação à composição. A combinação do acabamento dourado com o brilho delicado das pedras cria um visual elegante e refinado. Perfeito para festas, celebrações e ocasiões especiais, acrescentando um toque de glamour e delicadeza à produção.",
+  "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:52.000Z"
 }
