@@ -2,14 +2,18 @@
   "nome": "Colar Filha com Coração",
   "categoria": "colares",
   "imagens": [
-    {
-      "foto": "/img/produtos/colar-filha-com-coracao-1.webp"
-    }
+    "/img/produtos/colar-filha-com-coracao-1.webp"
   ],
-  "descricao": "Colar dourado com pingente de menina e coraçãozinho, uma homenagem cheia de amor. Perfeito para mães e para presentear. Combina com o colar de filhos e com o Brinco Coração Olho de Gato Dourado.",
+  "publico": "feminino",
+  "preco": 29.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
+  "descricao": "Colar dourado com pingente de menina e coraçãozinho, uma homenagem cheia de amor. Perfeito para mães e para presentear. Ideal para qualquer ocasião.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:25.000Z"
 }
