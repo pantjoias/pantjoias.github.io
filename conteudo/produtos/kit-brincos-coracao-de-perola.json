@@ -2,14 +2,18 @@
   "nome": "Kit Brincos Coração de Pérola",
   "categoria": "brincos",
   "imagens": [
-    {
-      "foto": "/img/produtos/kit-brincos-coracao-de-perola-1.webp"
-    }
+    "/img/produtos/kit-brincos-coracao-de-perola-1.webp"
   ],
+  "publico": "feminino",
+  "preco": null,
+  "precoAntigo": null,
+  "material": "",
   "descricao": "Um kit romântico com o brinco de corações em pérola como destaque, acompanhado de coraçãozinho dourado e ponto de luz para completar a orelha. Perfeito para encontros, festas e para presentear. Combina com o Colar Filha com Coração e com a Pulseira Mix Pérolas.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:57.000Z"
 }
