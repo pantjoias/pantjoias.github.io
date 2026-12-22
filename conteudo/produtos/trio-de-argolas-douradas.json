@@ -2,18 +2,18 @@
   "nome": "Trio de Argolas Douradas",
   "categoria": "brincos",
   "imagens": [
-    {
-      "foto": "/img/produtos/trio-de-argolas-douradas-1.webp"
-    }
+    "/img/produtos/trio-de-argolas-douradas-1.webp"
   ],
-  "descricao": "Trio de argolas douradas encorpadas, em tamanhos que se completam, para uma composição moderna e cheia de presença. Ideal para o dia a dia, trabalho e passeios. Combina com o Colar Elos Retangulares Dourado e com a Pulseira Elos Retangulares Dourada.",
-  "detalhes": [
-    {
-      "detalhe": "Acompanha 3 pares em tamanhos diferentes"
-    }
-  ],
+  "publico": "feminino",
+  "preco": 29.99,
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
+  "descricao": "Trio de argolas douradas encorpadas, em tamanhos que se completam, para uma composição moderna e cheia de presença. Ideal para o dia a dia, trabalho e passeios.",
+  "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:58.000Z"
 }
