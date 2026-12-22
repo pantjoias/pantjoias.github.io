@@ -2,18 +2,18 @@
   "nome": "Trio Ponto de Luz",
   "categoria": "brincos",
   "imagens": [
-    {
-      "foto": "/img/produtos/trio-ponto-de-luz-1.webp"
-    }
+    "/img/produtos/trio-ponto-de-luz-1.webp"
   ],
-  "descricao": "Três pontos de luz em tamanhos diferentes para montar uma composição delicada na orelha. Perfeito para quem tem mais de um furo e ama brilho discreto no dia a dia. Combina com o Conjunto Ponto de Luz Prata e com a Pulseira Riviera Prata.",
-  "detalhes": [
-    {
-      "detalhe": "Acompanha 3 pares em tamanhos diferentes"
-    }
-  ],
+  "publico": "feminino",
+  "preco": 17.9,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Três pontos de luz em tamanhos diferentes para montar uma composição delicada na orelha. Perfeito para quem tem mais de um furo e ama brilho discreto no dia a dia.",
+  "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-20T12:59:59.000Z"
 }
