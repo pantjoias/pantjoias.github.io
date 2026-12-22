@@ -488,3 +488,10 @@ h3 { letter-spacing: .02em; }
 .detalhe h1 { font-size: clamp(26px, 3vw, 36px); line-height: 1.2; }
 .item h3 { font-size: 17px; }
 @media (max-width: 600px) { .produto-info h3 { font-size: 15px; } }
+
+/* ---------- Estoque ---------- */
+.selo-esgotado { position: absolute; top: 12px; left: 12px; z-index: 3; background: var(--tinta); color: var(--branco); font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 999px; letter-spacing: .04em; }
+.produto:has(.selo-esgotado) .produto-foto img { opacity: .55; }
+.produto .btn-add:disabled { cursor: not-allowed; border-color: var(--linha); color: var(--tinta-suave); background: var(--marfim-2); }
+.estoque-info { display: inline-block; margin: 4px 0 18px; font-size: 14px; font-weight: 600; color: var(--ouro-escuro); }
+.estoque-info.esgotado { color: var(--tinta); background: var(--marfim-2); padding: 6px 14px; border-radius: 999px; }
