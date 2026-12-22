@@ -4,7 +4,9 @@
   "imagens": [
     "/img/produtos/anel-losango-dourado-1.webp"
   ],
+  "publico": "feminino",
   "preco": 19.99,
+  "estoque": 1,
   "precoAntigo": null,
   "material": "",
   "descricao": "Moderno e cheio de personalidade, o Anel Olho Grego Dourado é perfeito para quem ama acessórios que se destacam. Com detalhe de olho grego e acabamento trabalhado, traz elegância e sofisticação para as mãos. Ideal para usar sozinho ou combinar com outros anéis, criando composições únicas e estilosas.",
