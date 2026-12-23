@@ -148,7 +148,6 @@
     const umaVolta = frases.map((f, i) => `<span${i === 0 ? ' class="forte"' : ""}>${esc(f)}</span>`).join("");
     const faixa = umaVolta + umaVolta;
     $("#cabecalho").innerHTML = `
-      <div class="aviso" role="marquee" aria-label="${esc(frases.join(" · "))}"><div class="aviso-trilho" aria-hidden="true">${faixa}${faixa}</div></div>
       <header class="topo">
         <div class="container topo-inner">
           <div class="esquerda">
