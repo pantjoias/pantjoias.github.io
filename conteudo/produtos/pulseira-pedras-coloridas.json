@@ -2,16 +2,19 @@
   "nome": "Pulseira Pedras Coloridas",
   "categoria": "pulseiras",
   "imagens": [
-    {
-      "foto": "/img/produtos/pulseira-pedras-coloridas-1.webp"
-    }
+    "/img/produtos/pulseira-pedras-coloridas-1.webp"
   ],
+  "publico": "feminino",
   "preco": 25,
+  "estoque": 1,
   "precoAntigo": 29.99,
+  "material": "Aço inoxidável dourado",
   "descricao": "Delicada e cheia de charme, a Pulseira Colors é perfeita para quem ama acessórios com um toque de cor. Com correntinha dourada e pedrinhas coloridas, traz leveza e alegria para qualquer produção. Ideal para passeios, viagens, encontros e para deixar o look do dia a dia ainda mais especial.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
+  "provaDagua": true,
   "data": "2026-12-10T19:13:20.000Z"
 }
