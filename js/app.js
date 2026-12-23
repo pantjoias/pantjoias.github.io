@@ -142,12 +142,12 @@
     const h = pagina === "catalogo" ? hashAtual() : "";
     const cat = h.startsWith("masculino") ? "masculino" : h;
     const ativo = (p, c = "") => (p === pagina && c === cat ? ' class="ativo" aria-current="page"' : "");
-    const aviso = L.freteGratisAcimaDe ? `Frete grátis a partir de ${real(L.freteGratisAcimaDe)}` : L.slogan;
-    // Faixa de avisos que corre de um lado ao outro no topo do site
-    const frases = [aviso, "Joias à prova d'água e suor, hipoalergênicas", "Nunca mais use joias que escurecem", "Atendimento pelo WhatsApp"];
+    // Faixa de avisos que corre de um lado ao outro no topo do site (frete é combinado no WhatsApp)
+    const frases = ["Joias à prova d'água e suor, hipoalergênicas", "Nunca mais use joias que escurecem", "Embalagem pronta para presente", "Atendimento pelo WhatsApp"];
     const umaVolta = frases.map((f, i) => `<span${i === 0 ? ' class="forte"' : ""}>${esc(f)}</span>`).join("");
     const faixa = umaVolta + umaVolta;
     $("#cabecalho").innerHTML = `
+      <div class="aviso" role="marquee" aria-label="${esc(frases.join(" · "))}"><div class="aviso-trilho" aria-hidden="true">${faixa}${faixa}</div></div>
       <header class="topo">
         <div class="container topo-inner">
           <div class="esquerda">
