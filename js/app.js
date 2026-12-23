@@ -144,7 +144,7 @@
     const ativo = (p, c = "") => (p === pagina && c === cat ? ' class="ativo" aria-current="page"' : "");
     // Faixa de avisos que corre de um lado ao outro no topo do site (frete é combinado no WhatsApp)
     const frases = ["Joias à prova d'água e suor, hipoalergênicas", "Nunca mais use joias que escurecem", "Embalagem pronta para presente", "Atendimento pelo WhatsApp"];
-    const umaVolta = frases.map((f, i) => `<span${i === 0 ? ' class="forte"' : ""}>${esc(f)}</span>`).join("");
+    const umaVolta = frases.map((f) => `<span>${esc(f)}</span>`).join("");
     const faixa = umaVolta + umaVolta;
     $("#cabecalho").innerHTML = `
       <div class="aviso" role="marquee" aria-label="${esc(frases.join(" · "))}"><div class="aviso-trilho" aria-hidden="true">${faixa}${faixa}</div></div>
