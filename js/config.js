@@ -17,7 +17,7 @@ window.LOJA = {
 
   // Frete: texto exibido no carrinho (o valor é combinado no WhatsApp)
   textoFrete: "Frete calculado e combinado pelo WhatsApp.",
-  freteGratisAcimaDe: 199, // 0 = não exibir aviso de frete grátis
+  freteGratisAcimaDe: 0, // 0 = não exibir aviso de frete grátis (frete combinado no WhatsApp)
 
   formasPagamento: ["Pix", "Cartão de crédito", "Cartão de débito", "Dinheiro"],
   // Aviso mostrado quando a cliente escolhe cartão
