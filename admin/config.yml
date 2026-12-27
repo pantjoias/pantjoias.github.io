@@ -89,6 +89,15 @@ collections:
       - { label: Descrição, name: descricao, widget: text, required: false }
       - { label: Detalhes, name: detalhes, widget: list, required: false, hint: "Medidas, fecho, banho… um por linha.", field: { label: Detalhe, name: detalhe, widget: string } }
       - { label: Tamanhos (anéis e pulseiras), name: tamanhos, widget: list, required: false, hint: "Para anéis, o número do aro (ex.: 14, 15, 16). Para pulseiras, a medida (ex.: 16 cm, 18 cm, 20 cm). Deixe vazio se a peça tem tamanho único.", field: { label: Tamanho, name: tamanho, widget: string } }
+      - label: Modelos (cores)
+        name: modelos
+        widget: list
+        required: false
+        summary: "{{nome}}"
+        hint: "Ex.: Dourado, Prata, Prata c/ Dourado. A cliente escolhe o modelo antes de pôr na sacola. Desligue 'Disponível' quando um modelo acabar: ele aparece riscado no site."
+        fields:
+          - { label: Nome do modelo, name: nome, widget: string }
+          - { label: Disponível, name: disponivel, widget: boolean, default: true }
       - label: Selo
         name: selo
         widget: select
