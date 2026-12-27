@@ -246,6 +246,8 @@
   }
   // Público da peça: "unissex" aparece tanto no feminino quanto no masculino
   const servePara = (p, pub) => !pub || p.publico === pub || p.publico === "unissex";
+  // Nome do tamanho: anel usa "aro"; pulseira e outras peças usam "tamanho"
+  const nomeTam = (p) => (p.categoria === "aneis" ? "aro" : "tamanho");
   function cartaoProduto(p) {
     const url = `produto.html#${p.id}`;
     const selo = p.selo ? `<span class="selo${p.precoAntigo ? " oferta" : ""}">${esc(p.selo)}</span>` : "";
@@ -420,7 +422,7 @@
           ${htmlPrecos(p)}
           ${p.preco && p.precoAntigo > p.preco ? `<span class="economia">Você economiza ${real(p.precoAntigo - p.preco)}</span>` : ""}
           <p class="descricao">${esc(p.descricao)}</p>
-          ${p.tamanhos ? `<div class="opcao"><div class="opcao-titulo">Tamanho do aro</div>
+          ${p.tamanhos ? `<div class="opcao"><div class="opcao-titulo">${p.categoria === "aneis" ? "Tamanho do aro" : "Tamanho"}</div>
             <div class="tamanhos">${p.tamanhos.map((t) => `<button data-tam="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join("")}</div>
             <div class="erro-tamanho" id="erro-tam" hidden>Escolha um tamanho para continuar.</div></div>` : ""}
           ${p.preco && esgotado(p) ? `<div class="estoque-info esgotado">Esgotado no momento</div>`
@@ -438,7 +440,7 @@
         $("#whats-produto").href = linkWhats(p.preco && esgotado(p)
           ? `Olá! A peça *${p.nome}* está esgotada no site. Pode me avisar quando chegar?`
           : p.preco
-          ? `Olá! Tenho interesse na peça *${p.nome}*${p.material ? ` (${p.material})` : ""}${tamanho ? `, tamanho ${tamanho}` : ""}, quantidade ${qtd}, valor ${real(p.preco)}.`
+          ? `Olá! Tenho interesse na peça *${p.nome}*${p.material ? ` (${p.material})` : ""}${tamanho ? `, ${nomeTam(p)} ${tamanho}` : ""}, quantidade ${qtd}, valor ${real(p.preco)}.`
           : `Olá! Tenho interesse na peça *${p.nome}*${tamanho ? `, tamanho ${tamanho}` : ""}. Qual o valor?`);
       };
       atualizarWhats();
@@ -463,7 +465,7 @@
         const entrou = Sacola.adicionar(p.id, qtd, tamanho);
         if (!entrou) { avisar(`Você já colocou na sacola todas as unidades disponíveis desta peça.`); return; }
         avisar(entrou < qtd ? `Só havia mais ${entrou} ${entrou === 1 ? "unidade" : "unidades"} desta peça: ${entrou} ${entrou === 1 ? "foi adicionada" : "foram adicionadas"} à sacola.`
-          : `${p.nome}${tamanho ? ` (aro ${tamanho})` : ""} foi adicionado à sacola.`);
+          : `${p.nome}${tamanho ? ` (${nomeTam(p)} ${tamanho})` : ""} foi adicionado à sacola.`);
       });
 
       // ---- Compre junto: a peça + até 2 que combinam (de outras categorias) ----
@@ -490,7 +492,7 @@
               <span class="cj-valor" id="cj-valor"></span>
               <span class="pequeno" id="cj-parcela"></span>
               <button class="btn" id="cj-add">Adicionar à sacola</button>
-              <span class="erro-tamanho" id="cj-erro" hidden>Escolha o tamanho do aro acima.</span>
+              <span class="erro-tamanho" id="cj-erro" hidden>Escolha o tamanho acima.</span>
             </div>
           </div>`;
         const marcados = () => todos.filter((_, i) => i === 0 || caixa.querySelector(`[data-cj="${i}"]`).checked);
@@ -562,7 +564,7 @@
             const p = acharProduto(i.id);
             return `<li class="item">
               <a href="produto.html#${p.id}"><img src="${esc(p.imagens[0])}" alt="${esc(p.nome)}" width="800" height="800"></a>
-              <div><span class="meta">${esc(p.material)}${i.tamanho ? ` · Aro ${esc(i.tamanho)}` : ""}</span>
+              <div><span class="meta">${esc(p.material)}${i.tamanho ? ` · ${p.categoria === "aneis" ? "Aro" : "Tamanho"} ${esc(i.tamanho)}` : ""}</span>
                 <h3><a href="produto.html#${p.id}">${esc(p.nome)}</a></h3>
                 <span class="meta">${real(p.preco)} cada</span></div>
               <div class="direita">
@@ -625,7 +627,7 @@
       erro.hidden = true;
       const linhas = Sacola.ler().map((i) => {
         const p = acharProduto(i.id);
-        return `• ${i.qtd}x ${p.nome}${i.tamanho ? ` (aro ${i.tamanho})` : ""} — ${real(p.preco * i.qtd)}`;
+        return `• ${i.qtd}x ${p.nome}${i.tamanho ? ` (${nomeTam(p)} ${i.tamanho})` : ""} — ${real(p.preco * i.qtd)}`;
       });
       const msg = [
         `Olá, *${L.nome}*! Gostaria de fazer um pedido:`, "", ...linhas, "",
