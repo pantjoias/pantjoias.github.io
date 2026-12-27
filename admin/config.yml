@@ -88,7 +88,7 @@ collections:
         options: ["Aço inoxidável", "Aço inoxidável dourado", "Aço inoxidável rosé", "Folheado a ouro 18k", "Folheado a prata", "Folheado a ródio"]
       - { label: Descrição, name: descricao, widget: text, required: false }
       - { label: Detalhes, name: detalhes, widget: list, required: false, hint: "Medidas, fecho, banho… um por linha.", field: { label: Detalhe, name: detalhe, widget: string } }
-      - { label: Tamanhos (anéis), name: tamanhos, widget: list, required: false, hint: "Só para anéis. Ex.: 14, 15, 16", field: { label: Tamanho, name: tamanho, widget: string } }
+      - { label: Tamanhos (anéis e pulseiras), name: tamanhos, widget: list, required: false, hint: "Para anéis, o número do aro (ex.: 14, 15, 16). Para pulseiras, a medida (ex.: 16 cm, 18 cm, 20 cm). Deixe vazio se a peça tem tamanho único.", field: { label: Tamanho, name: tamanho, widget: string } }
       - label: Selo
         name: selo
         widget: select
