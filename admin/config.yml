@@ -94,9 +94,10 @@ collections:
         widget: list
         required: false
         summary: "{{nome}}"
-        hint: "Ex.: Dourado, Prata, Prata c/ Dourado. A cliente escolhe o modelo antes de pôr na sacola. Desligue 'Disponível' quando um modelo acabar: ele aparece riscado no site."
+        hint: "Ex.: Dourado, Prata, Prata c/ Dourado. A cliente escolhe o modelo antes de pôr na sacola. Coloque a quantidade de cada um: ela aparece no site (ex.: 9 em estoque) e, com 0, o modelo fica riscado."
         fields:
           - { label: Nome do modelo, name: nome, widget: string }
+          - { label: Quantidade deste modelo, name: estoque, widget: number, value_type: int, min: 0, step: 1, required: false, hint: "Deixe vazio para não limitar. Com 0 o modelo aparece riscado." }
           - { label: Disponível, name: disponivel, widget: boolean, default: true }
       - label: Selo
         name: selo
