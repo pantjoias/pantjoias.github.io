@@ -171,7 +171,7 @@
     const cat = h.startsWith("masculino") ? "masculino" : h;
     const ativo = (p, c = "") => (p === pagina && c === cat ? ' class="ativo" aria-current="page"' : "");
     // Faixa de avisos que corre de um lado ao outro no topo do site (frete é combinado no WhatsApp)
-    const frases = ["Joias à prova d'água e suor, hipoalergênicas", "Nunca mais use joias que escurecem", "Embalagem pronta para presente", "Atendimento pelo WhatsApp"];
+    const frases = ["Joias à prova d'água e suor, hipoalergênicas", "Nunca mais use joias que escurecem", "Entregas para todo o Brasil", "Atendimento pelo WhatsApp"];
     const umaVolta = frases.map((f) => `<span>${esc(f)}</span>`).join("");
     const faixa = umaVolta + umaVolta;
     $("#cabecalho").innerHTML = `
