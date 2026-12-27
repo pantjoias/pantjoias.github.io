@@ -20,7 +20,7 @@ for (const arquivo of readdirSync(pasta).filter((f) => f.endsWith(".json")).sort
       precoAntigo: Number(p.precoAntigo) || 0,
       descricao: p.descricao || "",
       detalhes: (p.detalhes || []).map((d) => (typeof d === "string" ? d : d && d.detalhe)).filter(Boolean),
-      modelos: (p.modelos || []).map((m) => (typeof m === "string" ? { nome: m, disponivel: true } : { nome: (m && m.nome) || "", disponivel: !(m && m.disponivel === false) })).filter((m) => m.nome),
+      modelos: (p.modelos || []).map((m) => (typeof m === "string" ? { nome: m, disponivel: true } : { nome: (m && m.nome) || "", disponivel: !(m && m.disponivel === false), estoque: m && m.estoque !== undefined && m.estoque !== null && m.estoque !== "" ? Number(m.estoque) : null })).filter((m) => m.nome),
       tamanhos: (p.tamanhos || []).map((t) => (typeof t === "string" ? t : t && t.tamanho)).filter(Boolean),
       selo: p.selo || "",
       destaque: !!p.destaque,
