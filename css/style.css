@@ -502,3 +502,5 @@ h3 { letter-spacing: .02em; }
 .modelos button:hover:not(:disabled) { border-color: var(--tinta); }
 .modelos button[aria-pressed="true"] { border-color: var(--tinta); background: var(--tinta); color: var(--branco); }
 .modelos button:disabled { text-decoration: line-through; color: var(--tinta-suave); opacity: .55; cursor: not-allowed; background: var(--marfim-2); }
+
+.estoque-qtd { margin: -4px 0 14px; font-size: 13px; color: var(--tinta-suave); padding-left: 4px; }
