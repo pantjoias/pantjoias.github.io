@@ -41,7 +41,13 @@
       // Modelos (cores): ex. Dourado / Prata; os indisponíveis aparecem riscados
       modelos: (() => {
         const m = (Array.isArray(p.modelos) ? p.modelos : [])
-          .map((x) => (typeof x === "string" ? { nome: x, disponivel: true } : { nome: String((x && x.nome) || "").trim(), disponivel: !(x && x.disponivel === false) }))
+          .map((x) => {
+            if (typeof x === "string") return { nome: x, disponivel: true, estoque: null };
+            const e = x && x.estoque;
+            const estoque = e === "" || e == null || isNaN(Number(e)) ? null : Math.max(0, Math.floor(Number(e)));
+            // quantidade 0 também deixa o modelo riscado
+            return { nome: String((x && x.nome) || "").trim(), disponivel: !(x && x.disponivel === false) && estoque !== 0, estoque };
+          })
           .filter((x) => x.nome);
         return m.length ? m : null;
       })(),
@@ -87,19 +93,35 @@
   /* ---------- sacola (carrinho) ---------- */
   // Estoque: quantas unidades a cliente ainda pode colocar na sacola
   const limite = (p) => (p.estoque == null ? 20 : Math.min(20, p.estoque));
+  // limite do modelo (ex.: só 2 no prata); null = o modelo não tem quantidade própria
+  const limiteModelo = (p, modelo) => {
+    const m = p.modelos && modelo ? p.modelos.find((x) => x.nome === modelo) : null;
+    return m && m.estoque != null ? Math.min(20, m.estoque) : null;
+  };
   const esgotado = (p) => p.estoque === 0 || (!!p.modelos && !p.modelos.some((m) => m.disponivel));
   const Sacola = {
     ler() {
       let itens;
       try { itens = JSON.parse(localStorage.getItem(CHAVE)) || []; } catch { itens = Sacola._memoria || []; }
-      const usado = {};
+      const usado = {}, usadoMod = {};
       return itens.filter((i) => { const p = acharProduto(i.id); return p && p.preco > 0; }).map((i) => {
-        const q = Math.min(i.qtd, limite(acharProduto(i.id)) - (usado[i.id] || 0));
+        const p = acharProduto(i.id), chave = i.id + "|" + (i.modelo || ""), lm = limiteModelo(p, i.modelo);
+        let q = Math.min(i.qtd, limite(p) - (usado[i.id] || 0));
+        if (lm != null) q = Math.min(q, lm - (usadoMod[chave] || 0));
         usado[i.id] = (usado[i.id] || 0) + Math.max(q, 0);
+        usadoMod[chave] = (usadoMod[chave] || 0) + Math.max(q, 0);
         return { ...i, qtd: q };
       }).filter((i) => i.qtd > 0);
     },
     doProduto(id, exceto = -1) { return Sacola.ler().reduce((s, i, n) => s + (i.id === id && n !== exceto ? i.qtd : 0), 0); },
+    doModelo(id, modelo, exceto = -1) { return Sacola.ler().reduce((s, i, n) => s + (i.id === id && (i.modelo || "") === modelo && n !== exceto ? i.qtd : 0), 0); },
+    // quantas unidades ainda cabem na sacola desta peça/modelo
+    livre(id, modelo = "", exceto = -1) {
+      const p = acharProduto(id), lm = limiteModelo(p, modelo);
+      let n = limite(p) - Sacola.doProduto(id, exceto);
+      if (lm != null) n = Math.min(n, lm - Sacola.doModelo(id, modelo, exceto));
+      return Math.max(0, n);
+    },
     salvar(itens) {
       Sacola._memoria = itens;
       try { localStorage.setItem(CHAVE, JSON.stringify(itens)); } catch {}
@@ -107,8 +129,7 @@
     },
     // devolve quantas unidades entraram de fato (respeitando o estoque)
     adicionar(id, qtd = 1, tamanho = "", modelo = "") {
-      const p = acharProduto(id);
-      const add = Math.max(0, Math.min(qtd, limite(p) - Sacola.doProduto(id)));
+      const add = Math.min(qtd, Sacola.livre(id, modelo));
       if (!add) return 0;
       const itens = Sacola.ler();
       const existente = itens.find((i) => i.id === id && i.tamanho === tamanho && (i.modelo || "") === modelo);
@@ -120,7 +141,7 @@
     alterar(indice, qtd) {
       const itens = Sacola.ler();
       if (!itens[indice]) return true;
-      const max = limite(acharProduto(itens[indice].id)) - Sacola.doProduto(itens[indice].id, indice);
+      const max = Sacola.livre(itens[indice].id, itens[indice].modelo || "", indice);
       const ok = qtd <= max;
       if (qtd <= 0) itens.splice(indice, 1); else itens[indice].qtd = Math.min(qtd, max);
       Sacola.salvar(itens);
@@ -440,11 +461,12 @@
             <div class="tamanhos">${p.tamanhos.map((t) => `<button data-tam="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join("")}</div>
             <div class="erro-tamanho" id="erro-tam" hidden>Escolha um tamanho para continuar.</div></div>` : ""}
           ${p.preco && esgotado(p) ? `<div class="estoque-info esgotado">Esgotado no momento</div>`
-            : p.preco && p.estoque != null && p.estoque <= 5 ? `<div class="estoque-info">${p.estoque === 1 ? "Última unidade disponível" : `Apenas ${p.estoque} unidades disponíveis`}</div>` : ""}
+            : ""}
           <div class="compra"${p.preco && !esgotado(p) ? "" : " hidden"}>
             <div class="qtd"><button data-q="-1" aria-label="Diminuir">−</button><output id="qtd">1</output><button data-q="1" aria-label="Aumentar">+</button></div>
             <button class="btn" id="adicionar">Adicionar à sacola</button>
           </div>
+          <div class="estoque-qtd" id="estoque-qtd" hidden></div>
           <a class="btn btn-whats btn-bloco" id="whats-produto" target="_blank" rel="noopener">${ICONE.whats.replace("<svg", '<svg width="20" height="20"')} ${!p.preco ? "Consultar preço pelo WhatsApp" : esgotado(p) ? "Avise-me quando chegar" : "Comprar pelo WhatsApp"}</a>
           <ul class="lista-detalhes">${p.detalhes.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
           <div class="garantias"><span>◆ Embalagem pronta para presente</span><span>◆ Dúvidas sobre a peça? Fale com a gente no WhatsApp</span></div>
@@ -458,6 +480,18 @@
           : `Olá! Tenho interesse na peça *${p.nome}*${tamanho ? `, tamanho ${tamanho}` : ""}. Qual o valor?`);
       };
       atualizarWhats();
+      // "9 em estoque" embaixo da quantidade (muda conforme o modelo escolhido)
+      const maxQtd = () => Math.max(1, Math.min(limite(p), limiteModelo(p, modelo) ?? 20));
+      const mostrarEstoque = () => {
+        const lm = limiteModelo(p, modelo);
+        const n = lm != null ? lm : p.modelos && !modelo && p.modelos.some((m) => m.estoque != null) ? null : p.estoque;
+        const el = $("#estoque-qtd");
+        if (!el) return;
+        el.hidden = n == null || !p.preco || esgotado(p);
+        el.textContent = n === 1 ? "Última unidade!" : `${n} em estoque`;
+        if (qtd > maxQtd()) { qtd = maxQtd(); $("#qtd").textContent = qtd; }
+      };
+      mostrarEstoque();
 
       alvo.querySelectorAll("[data-foto]").forEach((b) => b.addEventListener("click", () => {
         $("#foto").src = p.imagens[b.dataset.foto];
@@ -466,7 +500,7 @@
       alvo.querySelectorAll("[data-mod]").forEach((b) => b.addEventListener("click", () => {
         modelo = b.dataset.mod;
         alvo.querySelectorAll("[data-mod]").forEach((x) => x.setAttribute("aria-pressed", x === b));
-        $("#erro-mod").hidden = true; atualizarWhats();
+        $("#erro-mod").hidden = true; mostrarEstoque(); atualizarWhats();
       }));
       alvo.querySelectorAll("[data-tam]").forEach((b) => b.addEventListener("click", () => {
         tamanho = b.dataset.tam;
@@ -474,8 +508,8 @@
         $("#erro-tam").hidden = true; atualizarWhats();
       }));
       alvo.querySelectorAll("[data-q]").forEach((b) => b.addEventListener("click", () => {
-        const max = Math.max(1, limite(p));
-        if (qtd + Number(b.dataset.q) > max) avisar(max === 1 ? "Temos só 1 unidade desta peça." : `Temos só ${max} unidades desta peça.`);
+        const max = maxQtd();
+        if (qtd + Number(b.dataset.q) > max) avisar(max === 1 ? `Temos só 1 unidade${modelo ? ` no ${modelo}` : " desta peça"}.` : `Temos só ${max} unidades${modelo ? ` no ${modelo}` : " desta peça"}.`);
         qtd = Math.max(1, Math.min(max, qtd + Number(b.dataset.q)));
         $("#qtd").textContent = qtd; atualizarWhats();
       }));
@@ -483,7 +517,7 @@
         if (p.modelos && !modelo) { $("#erro-mod").hidden = false; return; }
         if (p.tamanhos && !tamanho) { $("#erro-tam").hidden = false; return; }
         const entrou = Sacola.adicionar(p.id, qtd, tamanho, modelo);
-        if (!entrou) { avisar(`Você já colocou na sacola todas as unidades disponíveis desta peça.`); return; }
+        if (!entrou) { avisar(`Você já colocou na sacola todas as unidades disponíveis ${modelo ? `do modelo ${modelo}` : "desta peça"}.`); return; }
         avisar(entrou < qtd ? `Só havia mais ${entrou} ${entrou === 1 ? "unidade" : "unidades"} desta peça: ${entrou} ${entrou === 1 ? "foi adicionada" : "foram adicionadas"} à sacola.`
           : `${p.nome}${opcoes(p, modelo, tamanho) ? ` (${opcoes(p, modelo, tamanho)})` : ""} foi adicionado à sacola.`);
       });
@@ -627,7 +661,7 @@
         const i = Sacola.ler()[a.dataset.alt];
         if (!Sacola.alterar(+a.dataset.alt, i.qtd + Number(a.dataset.d))) {
           const p = acharProduto(i.id);
-          avisar(p.estoque === 1 ? `Temos só 1 unidade de ${p.nome}.` : `Temos só ${p.estoque} unidades de ${p.nome}.`);
+          avisar(`Não temos mais unidades disponíveis de ${p.nome}${i.modelo ? ` (${i.modelo})` : ""}.`);
         }
         desenhar();
       }
