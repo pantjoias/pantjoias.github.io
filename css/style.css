@@ -495,3 +495,10 @@ h3 { letter-spacing: .02em; }
 .produto .btn-add:disabled { cursor: not-allowed; border-color: var(--linha); color: var(--tinta-suave); background: var(--marfim-2); }
 .estoque-info { display: inline-block; margin: 4px 0 18px; font-size: 14px; font-weight: 600; color: var(--ouro-escuro); }
 .estoque-info.esgotado { color: var(--tinta); background: var(--marfim-2); padding: 6px 14px; border-radius: 999px; }
+
+/* ---------- Modelos (cores) ---------- */
+.modelos { display: flex; flex-wrap: wrap; gap: 8px; }
+.modelos button { min-height: 44px; padding: 0 18px; border: 1px solid var(--linha); border-radius: 999px; background: var(--branco); font: inherit; font-size: 14px; font-weight: 600; color: var(--tinta); cursor: pointer; }
+.modelos button:hover:not(:disabled) { border-color: var(--tinta); }
+.modelos button[aria-pressed="true"] { border-color: var(--tinta); background: var(--tinta); color: var(--branco); }
+.modelos button:disabled { text-decoration: line-through; color: var(--tinta-suave); opacity: .55; cursor: not-allowed; background: var(--marfim-2); }
