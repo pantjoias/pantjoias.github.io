@@ -7,7 +7,7 @@ window.LOJA = {
 
   // WhatsApp: só números, com código do país (55) e DDD.
   // Exemplo: 55 + 85 + 999999999  ->  "5585999999999"
-  whatsapp: "558192116537",
+  whatsapp: "5581997356830",
 
   instagram: "https://www.instagram.com/pantjoias",   // link do seu perfil
   email: "pantjoias@gmail.com",
